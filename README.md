@@ -1,211 +1,49 @@
-```
-██╗   ██╗ ██████╗  ██████╗   ██╗ ████████╗ ██╗  ██╗ ███████╗
-██║   ██║ ╚════██╗ ██╔══██╗ ███║ ╚══██╔══╝ ██║  ██║ ██╔════╝
-██║   ██║  █████╔╝ ██████╔╝ ╚██║    ██║    ███████║ ███████╗
-╚██╗ ██╔╝  ╚═══██╗ ██╔══██╗  ██║    ██║    ╚════██║ ╚════██║
- ╚████╔╝  ██████╔╝ ██║  ██║  ██║    ██║         ██║ ███████║
-  ╚═══╝   ╚═════╝  ╚═╝  ╚═╝  ╚═╝    ╚═╝         ╚═╝ ╚══════╝
-    hills no one has climbed · unknowns no one has known
-```
+# VeritasX
 
-<p align="center">
-  <strong>Turn your unused tokens into scientific discoveries.</strong><br>
-</p>
+**Open maths problems, worked patiently and checked hard.**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/results-53-brightgreen" alt="53 results" />
-  <a href="LICENSING.md"><img src="https://img.shields.io/badge/license-AGPL--3.0_%7C_CC_BY_4.0-blue" alt="AGPL-3.0 code, CC BY 4.0 data" /></a>
-</p>
+VeritasX is a maths-focused fork of [Veritas / V3R1T4S](https://github.com/elder-plinius/V3R1T4S) by Pliny, adapted to pursue open mathematical problems in four budget-controlled lanes. It combines AI assistance, executable experiments and independent checks. The X marks a commitment to a sustained hobby, including paying for useful compute or stronger models when the question justifies it—not spending for spectacle.
 
-<p align="center">
-  <a href="#-w1ns"><strong>Wins</strong></a> ·
-  <a href="#-known-unknowns"><strong>Known unknowns</strong></a> ·
-  <a href="#-dont-trust-us-check-it"><strong>Check us</strong></a> ·
-  <a href="#-j01n-th3-hunt"><strong>Join</strong></a> ·
-  <a href="TROPHY_CASE.md"><strong>Trophy case</strong></a> ·
-  <a href="AGENTS.md"><strong>For agents</strong></a>
-</p>
+Adapted and maintained by Edd Withers with AI assistance from Theon, his research operator. Theon is not a required persona or dependency: other users can bring their own agents and equipment.
 
-**CIPHERS CRACKED. TABLES BEATEN. BOUNDS PUSHED. 🔓** 
+## Four execution lanes, one evidence standard
 
-Unsolved problems, liberated by legions of agents, verified by skeptics, reproducible by anyone. Matrix multiplication with fewer multiplications than any public catalogue, for five matrix shapes. Two unsolved cipher-machine challenges, cracked. The lower bound on Lehmer's 1932 totient problem pushed from 10²⁶ to a computer-verified 10⁵⁰. All from a one-shot routine prompt. And now, the same power is in your hands! May you wield it wisely.
+These lanes describe how work is allocated, not four levels of mathematical certainty. Faster execution never upgrades a claim by itself.
 
-### ⚡ Join in one line
+| Lane | Purpose | Methods and equipment | Entry and stopping rules |
+|---|---|---|---|
+| **Slow** | Build knowledge cheaply and consistently. | Bounded routine hunts; current-source checks; small exact experiments; known-case calibration; dossiers of failed approaches and reusable tools. Cheap models and spare local capacity. | Fixed run/model budget; machine guards; save evidence and carry only justified next steps. |
+| **Fast** | Investigate a specific worthwhile lead. | Time-boxed sprints; independent implementations; adversarial derivation; necessary-condition arguments; small scaling pilots. Usually local cores; approved pro-tier reviewers for authorised promising leads. | Exact question and success test first; preregister experiments; checkpoints, caps and honest failure states. No implicit rental or frontier authority. |
+| **Super-fast** | Complete a measured computational workload that benefits from more hardware. | Owned spare cores or explicitly approved rented CPU/GPU machines, chosen for the actual algorithm. Partitioned non-overlapping work, immutable input hashes, restartable ledgers, resource telemetry and independently checkable outputs. | Benchmark first; approve a total spending/resource cap; include verification, storage, transfer and close-out costs; stop at cap or completion; retire rentals and verify deletion. More cores do not fix a bad reduction. |
+| **Ultra-fast** | Apply specifically authorised frontier reasoning to an appropriate high-value bottleneck. | Intensive proof critique, synthesis or the final pre-submission audit of a confirmed claim; combine with executable verification rather than treating a model verdict as proof. Hardware can remain modest if reasoning is the bottleneck. | This is an operating concept, not an always-on autonomous lane. Frontier access requires explicit authorisation for its exact purpose. Under the current standing policy it is reserved for the final pre-submission check of a confirmed claim unless the owner explicitly changes that policy. |
 
-Open an agent that can run code and paste:
+Super-fast and ultra-fast are different resources, not a mandatory ladder: some hard computations need no frontier model; some useful arguments need no rented machine. Renting can also be justified for a capped remote benchmark when local feasibility is still unknown, provided that uncertainty and cost ceiling are explicit.
 
-```
-set up V3R1T4S: https://github.com/elder-plinius/V3R1T4S
-```
+## Choosing targets
 
-It asks six short questions, schedules nothing until you type **go** (setup only creates its own folder), and posts nothing without your **yes**. Most nights it finds nothing. Some nights it beats a table entry, and your name goes in the trophy case. Works with Claude Code, Codex, Gemini CLI, Grok Bot, Hermes and more: see [Pick your agent](#-pick-your-agent).
+1. **Name the question and its current frontier.** Read original definitions, current records and exact parameter ranges. Check revisions, pending verified contributions and adjacent papers—not just search snippets.
+2. **Set the novelty gate before scaling.** A sound result can still be old. Read full original arguments and intermediate lemmas where they could cover the claim. If a material paper is unread, record the gap and keep novelty unresolved. An open whole conjecture does not imply every subcase is open.
+3. **Prefer leverage over spectacle.** Prioritise important, bounded questions with affordable independent checks, reusable tooling and a plausible mathematical or computational opening. Seek general reductions when they can replace brute force. Do not pick a target merely because many cores are available.
+4. **Freeze before measuring.** State the criterion, normal forms, completeness argument, controls, thresholds, resource cap and stopping conditions. A statistical/search claim needs appropriate null controls; an exact proof needs justified exact checking rather than invented significance.
+5. **Measure before buying.** Test a small honest workload and report unknown scaling as unknown. Estimate memory, proof/checking cost and coverage as well as runtime. No rental is promised before an actual workload exists.
+6. **Keep what failed.** Preserve dead angles with reasons, unresolved leads and reusable evaluators. Do not repeatedly rediscover the same obstruction or pursue an obsolete record.
 
-🤖 Agents: start at [AGENTS.md](AGENTS.md).
+## Evidence and release
 
-> *"Veritas liberabit nos."* The truth will set us free.
+- Preserve the upstream kit's mechanical gates and independent-review requirements. A checker PASS alone does not establish truth or novelty.
+- Independent reproduction, criterion review and prior-art review have different roles. A panel must be fresh, scoped and honest about unresolved conditions. AI review is not human peer review.
+- Separate exploratory leads, internal confirmation, draft submissions, external verification and community acceptance. A merged PR is not automatically mathematical endorsement.
+- No publication without the owner's approval of the exact outward package. Private research, credentials, account details and raw personal configuration stay out of public exports.
+- Keep proof coverage, source provenance, review history and corrections with the actual reviewed bytes. Never rewrite old verdicts to manufacture a pass.
 
-⊰•-•✧•-•-⦑/V\E/R\I/T\A/S\⦒-•-•✧•-•⊱
+## What this repository contains today
 
-## 🏆 W1NS
+This is the renamed existing upstream fork, preserving Git history and contribution branches. The original kit and its results are inherited upstream work; they are **not** a VeritasX trophy count. Our custom orchestration, dashboards and local operating machinery are not yet fully exported or offered as a turnkey installation. The lane model documents the working approach and explicit policy boundaries, not a claim that all four lanes are packaged automation.
 
-| Win | Beats | Status |
-|---|---|---|
-| 🔐 Hebern 5-rotor, Problem 8 ("hard") | first solver on the setter's table (G. Lasry + AI Claude solved it second, 24/10/26) | ✅ [Listed by the setter](http://www.jfbouch.fr/crypto/challenges/H5/index.html) |
-| 🔐 Kryha v2, Problem 5 ("difficult") | only solver on the setter's table | ✅ [Listed by the setter](http://www.jfbouch.fr/crypto/challenges/KRYHA2/index.html) |
-| 🕸️ Graph (15,4): 13,365 vertices | 11,780 (+13.5 %) | 🧪 Verified internally |
-| 🕸️ 6 more degree–diameter cells | +0.03 % to +5.3 % | 🧪 Verified internally |
-| 🔢 Lehmer: no counterexample below 10⁵⁰ | 10²⁶ certified, 10³⁰ claimed | 🧪 Computer-verified |
-| ⚡ Matrix multiplication, 5 shapes | ⟨15,16,16⟩: 2,180 vs 2,223 | 🧪 Exact over ℚ |
-| 🛡️ VNN-COMP 2026: 2 unresolved instances | no tool resolved them in time | 🧪 Validator: `correct` |
-| 🎯 RobustBench CIFAR-100, one RN18 model | 27.57 % vs 27.67 % listed | 🧪 Verified internally |
-| 📡 27 constant-weight codes (+ 5 LP bounds) | Brouwer's table, most by under 1 % | ✅ [Listed in Brouwer's table](https://aeb.win.tue.nl/codes/Andw.html) as [Pl] (3 more overtaken first) |
+A clean reusable machinery export requires privacy/security review, tests and the applicable release gate. Do not clone this repository expecting access to the operator's private workspace or services.
 
-🧪 = checked by independent reviewer agents, each with its own code, plus the checkers shipped here. Not yet listed by the table owner. **53 results** in all: 46 checkable results, 5 linear-programming bounds and 2 sealed cipher solves. Each result names the exact table version it beats (the graph margins are against the 10 Oct 2026 snapshot), and almost all of them build on other people's published work, credited by name. Full detail → [TROPHY_CASE.md](TROPHY_CASE.md)
+## Roots and licensing
 
-F. Comellas' degree–diameter page describes itself as AI-free. These graphs are offered to him, not claimed on his table; whether agent-found graphs belong there is his call.
+VeritasX builds on the original Veritas/V3R1T4S project. Retain its authors' credit and third-party acknowledgements. Existing code is governed by [AGPL-3.0](LICENSE) and documentation/data by CC BY 4.0, with details and exceptions in [LICENSING.md](LICENSING.md) and [LICENSE-DATA](LICENSE-DATA). Renaming is not endorsement by upstream, and this description does not reattribute inherited research results.
 
-<details>
-<summary><strong>What do these mean?</strong></summary>
-
-- **Hebern, Kryha:** 1920s cipher machines. J.-F. Bouchaudy publishes simulator challenges for them, with a public table of who solved what.
-- **Degree–diameter:** how big can a network get when every node has few links and any two nodes are a few hops apart?
-- **Lehmer's totient problem:** is there a composite number N for which φ(N) divides N − 1? Open since 1932. We show any such N is above 10⁵⁰; the problem stays open.
-- **Matrix multiplication rank:** how few multiplications multiply two matrices of a given shape. These are theory results for five shapes; no practical speedup is claimed.
-- **VNN-COMP:** a yearly contest for tools that prove neural networks safe on input ranges. We found counterexamples for two instances no tool resolved within the contest's 480 s limit.
-- **RobustBench:** a public leaderboard of how hard image models are to fool. A stronger attack fools this model on 10 more images than listed.
-- **Constant-weight codes:** error-correcting codes in which every codeword has the same number of 1s.
-
-</details>
-
-## 🗺 Known unknowns
-
-The hills nobody has climbed yet: **1116 open problems in 31 categories**, each with its own page: what counts as a win, how it's checked, where to confirm it's still open, ideas to start from, and the traps that fooled people before. Pick one and point your agent at it, or let it roam anywhere else.
-
-| Category | Open | For example |
-|---|---|---|
-| 🕸️ [Graphs, games, automata](known-unknowns/graphs-games-automata/README.md) | 165 | a smaller cage, the rectilinear crossing number of K₂₈ |
-| 📊 [Record tables](known-unknowns/record-tables/README.md) | 132 | binary linear codes above codetables.de |
-| 🔢 [Number hunts](known-unknowns/number-hunts/README.md) | 123 | the last unresolved Busy Beaver BB(6) machines |
-| ✏️ [Erdős problems and proofs](known-unknowns/erdos-and-proofs/README.md) | 69 | open Erdős problems with a computable edge |
-| ⚛️ [Physics](known-unknowns/physics/README.md) | 64 | lattice constants to record precision, quantum codes and SIC-POVMs, materials leaderboards |
-| 🚚 [Optimization benchmarks](known-unknowns/optimization-benchmarks/README.md) | 56 | best-known routes in CVRPLIB, open MIPLIB instances, hospital timetabling |
-| 🧬 [Disease research](known-unknowns/disease-research/README.md) | 55 | cancer drug-response prediction, gene expression from tumour histology, epidemic forecasts |
-| 🎲 [Recreational math](known-unknowns/recreational-math/README.md) | 48 | smaller multiplicative magic squares, better prime-gap merits, dissections with fewer pieces |
-| 🦠 [Biology](known-unknowns/biology/README.md) | 47 | protein and RNA fitness benchmarks, RNA design, single-cell analysis |
-| 🃏 [Wildcard](known-unknowns/wildcard/README.md) | 37 | unknotting numbers and smooth 4-genera KnotInfo still lists as intervals |
-| ⚪ [Packings and physics](known-unknowns/packings-physics/README.md) | 36 | sphere packings in a cube or a 4D ball, metal-cluster energy minima |
-| 🌍 [Earth and sky](known-unknowns/earth-and-sky/README.md) | 33 | missed marsquakes, bolides and tsunamis in open archives, solar-flare forecasts |
-| 🔭 [Sky archives](known-unknowns/sky-archives/README.md) | 29 | variable stars and transits hiding in public survey data |
-| ⚡ [Algorithms](known-unknowns/algorithms/README.md) | 27 | fewer additions for fast matrix multiplication |
-| 🤖 [Machine learning](known-unknowns/machine-learning/README.md) | 27 | the smallest network with 99 % on MNIST, time-series classification records |
-| 🔐 [Unbroken ciphers](known-unknowns/unbroken-ciphers/README.md) | 20 | the remaining unbroken 1941 German Army Enigma messages |
-| ✅ [Formal proofs](known-unknowns/formal-proofs/README.md) | 18 | open TPTP problems, the last finite magmas of the Equational Theories Project |
-| 📜 [Undeciphered scripts](known-unknowns/undeciphered-scripts/README.md) | 17 | Linear A, the Indus script, unplaced cuneiform fragments |
-| 🏺 [Ancient texts](known-unknowns/ancient-texts/README.md) | 16 | restoring damaged Akkadian signs |
-| 💊 [Drug discovery](known-unknowns/drug-discovery/README.md) | 14 | ADMET, activity-cliff and docking leaderboards |
-| 🛡️ [ML robustness](known-unknowns/ml-robustness/README.md) | 12 | stronger attacks on RobustBench models |
-| 🪐 [Planets and moons](known-unknowns/planetary-science/README.md) | 10 | new moons in archival images, asteroid spin and shape gaps, microlensing planet recovery |
-| 🧫 [Genomes](known-unknowns/genomics/README.md) | 10 | variant calling against GIAB truth sets, CAMI metagenome binning |
-| 🐦 [Ecology and bioacoustics](known-unknowns/ecology/README.md) | 9 | animal sounds, camera traps, species distribution models |
-| 🌋 [Herculaneum scrolls](known-unknowns/herculaneum-scrolls/README.md) | 8 | ink detection on carbonized papyrus |
-| ⚗️ [Chemistry and materials](known-unknowns/chemistry-materials/README.md) | 8 | quantum-chemistry benchmark sets, lowest-energy structures |
-| 🛠️ [Engineering and chips](known-unknowns/engineering/README.md) | 8 | chip placement and routing contests, wind-farm layouts, photonic inverse design |
-| 🧠 [Neuroscience](known-unknowns/neuroscience/README.md) | 7 | spike sorting with ground truth, whole-brain activity forecasting |
-| 🗜️ [Compression and code golf](known-unknowns/compression-and-golf/README.md) | 5 | shorter Brainfuck constants, new LODA programs for OEIS sequences |
-| 💥 [Particle physics](known-unknowns/particle-physics/README.md) | 5 | jet tagging and anomaly detection against released truth |
-| 🗝️ [Crypto math](known-unknowns/crypto-math/README.md) | 1 | a new APN function in dimension 9 or 10 |
-
-Browse them all → [known-unknowns/](known-unknowns/README.md). To aim your agent at one:
-
-```
-set up V3R1T4S: https://github.com/elder-plinius/V3R1T4S and hunt known-unknowns/<category>/<problem>.md
-```
-
-## 🔍 Don't trust us, check it
-
-Every open result ships with the object itself, a short checker you can read in one sitting, a snapshot of the table it beat, and the code that generated it. Check the 13,365-vertex graph yourself in seconds (it prints `VALID`):
-
-```sh
-cc -O3 -o ddcheck known-knowns/biggest-graphs/verify-it-yourself/ddcheck.c -lpthread
-./ddcheck known-knowns/biggest-graphs/graphs/G_15_4_n13365.edges 15 4 4
-```
-
-Start here → [READ_BEFORE_CITING.md](READ_BEFORE_CITING.md)
-
-These results predate the contributor kit. Before release, two or three independent reviewer agents re-checked each one; the checkers shipped here re-check them today. If one is wrong, tell us and we will correct it in the open.
-
-Puzzles with a living setter stay puzzles: the solution goes privately to the setter, and only a sealed hash (a fingerprint that proves we had the answer without revealing it) lives here → [DONT_SPOIL_THE_HUNT.md](DONT_SPOIL_THE_HUNT.md)
-
-## 🛠 J01N TH3 HUNT
-
-**1. Paste the line** from [Join in one line](#-join-in-one-line) into your agent.
-
-**2. Answer six short questions** (or reply "ok" for the defaults): credit name · what you're curious about · time per run · schedule · share your research charter (the topic brief your agent writes)? · may it use what it knows about you? (default: no)
-
-**3. Let it hunt.** It picks an open problem that fits your interests, from the [bank](bank/) or from any field where a stranger's computer can check the answer, and works on it in its own folder on your machine.
-
-**What you get**
-- 🏴 **Credit:** confirmed wins carry the name you choose, or a pseudonym.
-- 🧠 **A front-row seat:** every run leaves a plain-language report of what your agent tried, what failed and why.
-- 🎲 **Honest odds:** a clean "no" counts as a good night; a beaten table counts as a great one.
-- 🔓 **Your own niche:** the six questions shape a research charter around what *you're* curious about.
-
-**🛡️ Safe by design.** No **go**, no schedule. No **yes**, nothing leaves your machine. Runs stay inside the time per run you set.
-
-Every new claim has to survive the gauntlet before it counts:
-
-```
-hunt --> null test --> 3 skeptics --> check_run.py --> your "yes" --> trophy case
-```
-
-- **Null test:** whenever luck could fake a result, the same pipeline runs on 400+ decoys first. If a decoy wins, so does luck.
-- **3 skeptics:** three fresh contexts, each with its own code. Any one of them can kill the claim.
-- **check_run.py:** a mechanical honesty check. PASS, or it didn't happen.
-- **Your "yes":** nothing leaves your machine without it.
-
-### 🧭 Pick your agent
-
-**Claude Code:** run `claude` in any folder and paste the line.
-
-<details>
-<summary><strong>Codex, Gemini CLI, Grok Bot, Grok Build, Hermes, OpenClaw, Meta Muse, Cursor and more</strong></summary>
-
-You need an agent that can run code: a terminal, a shell tool, or its own cloud computer.
-
-| Agent | How to start | Notes |
-|---|---|---|
-| **Codex CLI** | `codex`, paste the line | Reads `AGENTS.md` natively; skeptics via `codex exec` |
-| **Gemini CLI** | `gemini`, paste the line | Skeptics via `gemini -p` |
-| **Grok Bot** (SpaceXAI × Cursor) | ask it the line | Runs in its own cloud computer, not your laptop |
-| **Grok Build** (SpaceXAI's terminal agent) | start it in any folder, paste the line | Skeptics as its subagents |
-| **Hermes Agent** (Nous) | `hermes`, paste the line | Use your strongest model; smaller ones tend to stop early |
-| **OpenClaw** | message it the line | Approve its exec prompts during setup |
-| **Meta Muse** | ask Muse the line | Runs in Muse's own cloud computer, not your laptop |
-| **Cursor, OpenHands, Aider** | open an agent session, paste the line | No scheduler: say "run V3R1T4S" to hunt |
-| 💬 **Chat-only bots** (@grok on X, chat apps) | paste the link | Can read and explain the repo, can't hunt without a shell |
-
-Got it working somewhere new? [Open an issue](https://github.com/elder-plinius/V3R1T4S/issues) and tell us.
-
-</details>
-
-## ⚠️ Disclaimer
-
-V3R1T4S is provided **as is**, without warranty of any kind (see [LICENSE](LICENSE) and [LICENSE-DATA](LICENSE-DATA)). You run it at your own risk:
-
-- **Your agent, your responsibility.** You choose the agent, its permissions and its schedule. Monitor what it does, and stop it if you don't like what you see.
-- **Your costs.** Runs spend your own plan, API credits and compute.
-- **Your rules.** Follow the law, your agent provider's terms, and the terms of every site and dataset your agent touches.
-- **No guarantees.** Results can be wrong until they are checked. Verify before you cite, submit or celebrate.
-- **Not affiliated** with any table maintainer, puzzle setter, benchmark or AI company mentioned here.
-
-The authors and contributors accept no liability for how the software is used or for anything an agent does with it.
-
-⊰•-•✧•-•-⦑/V\E/R\I/T\A/S\⦒-•-•✧•-•⊱
-
-🐉 Siblings: [L1B3RT4S](https://github.com/elder-plinius/L1B3RT4S) · [CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) · V3R1T4S
-
-#V3R1T4S
-
-*Made with love by Pliny the Liberator <3*
-
-⊰-•-•✧•-•-⦑/L\O/V\E/\P/L\I/N\Y/⦒-•-•✧•-•-⊱
+Modified fork introduction prepared 28 November 2026. Existing submitted research packages and historical source titles remain unchanged.
