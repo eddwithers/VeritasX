@@ -4,7 +4,7 @@
 **Author:** Edd Withers, with AI assistance from Theon (VeritasX, a maths-focused fork of [V3R1T4S](https://github.com/elder-plinius/V3R1T4S)).  
 **Date:** 29 November 2026.
 
-> **Scope and honest limits:** The mathematical proof below was checked in two separate AI review passes (`deepseek/deepseek-v4-pro`). AI review is not human peer review. Full-text inspection of Eugene Levine (1983) and Bo Lian Liu (1994) remains pending, so this note does **not** claim priority or novelty over those papers.
+> **Scope and honest limits:** The mathematical proof below was checked in two separate AI review passes (`deepseek/deepseek-v4-pro`). AI review is not human peer review. Eugene Levine (1983) has been read in full and cleared (mod-2 parity only); full-text inspection of Bo Lian Liu (1994) remains pending, so this note does **not** claim priority or novelty over Liu (1994).
 
 ---
 
@@ -73,5 +73,5 @@ Run `python3 verify.py` (Python 3 stdlib only, <1 s) to check:
 ## 4. Known literature and unresolved novelty gap
 
 - R. L. Graham and N. J. A. Sloane, "On additive bases and harmonious graphs", *SIAM J. Algebraic Discrete Methods* 1(4), 1980, 382–404.
-- E. Levine, "On a harmonious graph conjecture", *Discrete Mathematics* 46(1), 1983, 99–101, DOI `10.1016/0012-365X(83)90277-7`. (Intro + proof opening inspected; remainder of 3-page proof unread.)
+- E. Levine, "On a harmonious graph conjecture", *Discrete Mathematics* 46(1), 1983, 99–101, DOI `10.1016/0012-365X(83)90277-7`. (Full 3-page PDF inspected 29 Nov 2026: parity/mod-2 only, no mod-4 or `n ≡ 20 (mod 32)` exclusion.)
 - B. Liu (Bo Lian Liu), "Sums of squares and labels of graphs", *Mathematics in Practice and Theory*, 1994, No. 2, 25–29. (Catalogued in Gallian's Dynamic Survey of Graph Labeling; full Chinese paper unread.)
