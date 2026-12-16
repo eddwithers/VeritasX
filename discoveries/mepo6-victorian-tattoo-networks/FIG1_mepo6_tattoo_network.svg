@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 645" width="1080" height="645" style="background:#ffffff;font-family:Helvetica,Arial,sans-serif">
+<defs>
+<marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/></marker>
+<marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/></marker>
+<marker id="arr-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/></marker>
+</defs>
+<text x="540" y="27" text-anchor="middle" font-size="16" font-weight="bold" fill="#111">MEPO 6 (1881&#x2013;1925, 135,996 Rows): North London Reciprocal Tattoo Network &amp; Custody-Overlap Disproof</text>
+<text x="540" y="52" text-anchor="middle" font-size="12.2" font-weight="bold" fill="#1e293b">(a) Directed Initial.-Surname Tattoo Network (Sole Rare-Surname Reciprocal Dyad, &#x2264;5 MEPO 6 Individuals)</text>
+<rect x="32" y="62" width="1016" height="252" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.1"/>
+<rect x="48" y="80" width="236" height="62" rx="7" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.7"/>
+<text x="166.0" y="99" text-anchor="middle" font-size="11.2" font-weight="bold" fill="#0f172a">Alfred Henry L. Balfour</text>
+<text x="166.0" y="115" text-anchor="middle" font-size="9.5" fill="#334155">1729 [1729-96] &amp; 568-00 (2 exams)</text>
+<text x="166.0" y="130" text-anchor="middle" font-size="9.2" fill="#475569">b. 1878 London (Wood Green addr.; 64&#x2013;65 in.)</text>
+<rect x="420" y="80" width="240" height="62" rx="7" fill="#fef2f2" stroke="#dc2626" stroke-width="1.7"/>
+<text x="540.0" y="99" text-anchor="middle" font-size="11.2" font-weight="bold" fill="#0f172a">Harry Warrick / Stanley</text>
+<text x="540.0" y="115" text-anchor="middle" font-size="9.5" fill="#334155">1407-00 (5 exams, 1900&#x2013;1918)</text>
+<text x="540.0" y="130" text-anchor="middle" font-size="9.2" fill="#475569">b. 1878&#x2013;79 London (Holloway addr.; 65.0&#x2013;65.5 in.)</text>
+<rect x="796" y="80" width="236" height="62" rx="7" fill="#fff7ed" stroke="#c2410c" stroke-width="1.7"/>
+<text x="914.0" y="99" text-anchor="middle" font-size="11.2" font-weight="bold" fill="#0f172a">William Jennings / John Field</text>
+<text x="914.0" y="115" text-anchor="middle" font-size="9.5" fill="#334155">319-02 (4 exams, 1902&#x2013;1912)</text>
+<text x="914.0" y="130" text-anchor="middle" font-size="9.2" fill="#475569">b. 1876&#x2013;80 London (Tailor; 64.5&#x2013;65.0 in.)</text>
+<rect x="118" y="224" width="304" height="64" rx="7" fill="#f0fdf4" stroke="#15803d" stroke-width="1.7"/>
+<text x="270.0" y="243" text-anchor="middle" font-size="11.2" font-weight="bold" fill="#0f172a">Henry Oliver Newton</text>
+<text x="270.0" y="259" text-anchor="middle" font-size="9.5" fill="#334155">2239-07 (rhc82127, 1907) &#x2022; b. 1879 London</text>
+<text x="270.0" y="274" text-anchor="middle" font-size="9.2" fill="#475569">Paddington addr. (62.5 in.); also bears "L. FIELD" r. arm</text>
+<rect x="665" y="224" width="275" height="64" rx="7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.7"/>
+<text x="802.5" y="243" text-anchor="middle" font-size="11.2" font-weight="bold" fill="#0f172a">Shared Tattoo Hub: "W. SALMON"</text>
+<text x="802.5" y="259" text-anchor="middle" font-size="9.5" fill="#334155">Occurs exactly 4 times in 135,996 MEPO 6 rows</text>
+<text x="802.5" y="274" text-anchor="middle" font-size="9.2" fill="#475569">Tattooed on right arm/wrist of BOTH Warrick &amp; Field</text>
+<line x1="284" y1="97" x2="418" y2="97" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)"/>
+<rect x="292.0" y="75.5" width="118" height="17" rx="4" fill="#fef2f2" stroke="#b91c1c" stroke-width="0.7" opacity="0.96"/>
+<text x="351.0" y="87.5" text-anchor="middle" font-size="9.4" font-weight="bold" fill="#b91c1c">"H. WARRICK" (leg)</text>
+<line x1="420" y1="127" x2="286" y2="127" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)"/>
+<rect x="288.0" y="130.5" width="126" height="17" rx="4" fill="#fef2f2" stroke="#b91c1c" stroke-width="0.7" opacity="0.96"/>
+<text x="351.0" y="142.5" text-anchor="middle" font-size="9.4" font-weight="bold" fill="#b91c1c">"A. BALFOUR" (l. arm)</text>
+<line x1="660" y1="111" x2="794" y2="111" stroke="#1d4ed8" stroke-width="2.1" marker-end="url(#arr-blue)"/>
+<rect x="665.0" y="86.5" width="124" height="17" rx="4" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.7" opacity="0.96"/>
+<text x="727.0" y="98.5" text-anchor="middle" font-size="9.4" font-weight="bold" fill="#1d4ed8">"W. JENNINGS" (l. arm)</text>
+<line x1="340" y1="224" x2="472" y2="144" stroke="#1d4ed8" stroke-width="1.9" marker-end="url(#arr-blue)"/>
+<rect x="250.0" y="166.5" width="120" height="17" rx="4" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.7" opacity="0.96"/>
+<text x="310.0" y="178.5" text-anchor="middle" font-size="9.4" font-weight="bold" fill="#1d4ed8">"H. WARRICK" (l. arm)</text>
+<line x1="590" y1="142" x2="725" y2="222" stroke="#475569" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arr-slate)"/>
+<line x1="875" y1="142" x2="835" y2="222" stroke="#475569" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arr-slate)"/>
+<rect x="512.0" y="184.5" width="128" height="17" rx="4" fill="#f8fafc" stroke="#334155" stroke-width="0.7" opacity="0.96"/>
+<text x="576.0" y="196.5" text-anchor="middle" font-size="9.4" font-weight="bold" fill="#334155">"W. SALMON" (r. arm)</text>
+<rect x="875.0" y="176.5" width="134" height="17" rx="4" fill="#f8fafc" stroke="#334155" stroke-width="0.7" opacity="0.96"/>
+<text x="942.0" y="188.5" text-anchor="middle" font-size="9.4" font-weight="bold" fill="#334155">"W. SALMON" (r. wrist)</text>
+<text x="540" y="305" text-anchor="middle" font-size="9.4" fill="#475569">Lifting the common-surname filter across all 135,996 rows yields a 2nd custody-verified reciprocal dyad in Manchester: W. Connor/Thompson (2301-02) &#x2194; W. Mills (991-07; 108 d overlap).</text>
+<text x="540" y="342" text-anchor="middle" font-size="12.2" font-weight="bold" fill="#1e293b">(b) Custody-Overlap Proof (Inclusive Days): Simultaneous Incarceration Across Distinct Prisons Disproves Alias Hypothesis</text>
+<rect x="215" y="354" width="830" height="196" fill="#fbfcfe" stroke="#222" stroke-width="1.1"/>
+<line x1="215.0" y1="354" x2="215.0" y2="550" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="215.0" y="566" text-anchor="middle" font-size="10.2" fill="#333">1895</text>
+<line x1="284.2" y1="354" x2="284.2" y2="550" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="284.2" y="566" text-anchor="middle" font-size="10.2" fill="#333">1897</text>
+<line x1="353.3" y1="354" x2="353.3" y2="550" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="353.3" y="566" text-anchor="middle" font-size="10.2" fill="#333">1899</text>
+<line x1="422.5" y1="354" x2="422.5" y2="550" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="422.5" y="566" text-anchor="middle" font-size="10.2" fill="#333">1901</text>
+<line x1="491.6" y1="354" x2="491.6" y2="550" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="491.6" y="566" text-anchor="middle" font-size="10.2" fill="#333">1903</text>
+<line x1="560.8" y1="354" x2="560.8" y2="550" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="560.8" y="566" text-anchor="middle" font-size="10.2" fill="#333">1905</text>
+<line x1="630.0" y1="354" x2="630.0" y2="550" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="630.0" y="566" text-anchor="middle" font-size="10.2" fill="#333">1907</text>
+<line x1="699.2" y1="354" x2="699.2" y2="550" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="699.2" y="566" text-anchor="middle" font-size="10.2" fill="#333">1909</text>
+<line x1="768.3" y1="354" x2="768.3" y2="550" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="768.3" y="566" text-anchor="middle" font-size="10.2" fill="#333">1911</text>
+<line x1="837.5" y1="354" x2="837.5" y2="550" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="837.5" y="566" text-anchor="middle" font-size="10.2" fill="#333">1913</text>
+<line x1="906.7" y1="354" x2="906.7" y2="550" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="906.7" y="566" text-anchor="middle" font-size="10.2" fill="#333">1915</text>
+<line x1="975.9" y1="354" x2="975.9" y2="550" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="975.9" y="566" text-anchor="middle" font-size="10.2" fill="#333">1917</text>
+<line x1="1045.0" y1="354" x2="1045.0" y2="550" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="1045.0" y="566" text-anchor="middle" font-size="10.2" fill="#333">1919</text>
+<rect x="370.8" y="354" width="22.3" height="196" fill="#bfdbfe" opacity="0.45"/>
+<text x="381.9" y="368" text-anchor="middle" font-size="9" font-weight="bold" fill="#1e3a8a">236 d</text>
+<rect x="423.8" y="354" width="36.6" height="196" fill="#fecaca" opacity="0.45"/>
+<text x="442.1" y="368" text-anchor="middle" font-size="9.4" font-weight="bold" fill="#991b1b">388 d</text>
+<rect x="633.6" y="354" width="35.5" height="196" fill="#fecaca" opacity="0.45"/>
+<text x="651.3" y="368" text-anchor="middle" font-size="9.4" font-weight="bold" fill="#991b1b">376 d</text>
+<rect x="677.0" y="354" width="34.4" height="196" fill="#fecaca" opacity="0.45"/>
+<text x="694.2" y="368" text-anchor="middle" font-size="9.4" font-weight="bold" fill="#991b1b">364 d</text>
+<text x="205" y="402" text-anchor="end" font-size="11" font-weight="bold" fill="#1d4ed8">A. Balfour (568-00)</text>
+<line x1="215" y1="398" x2="1045" y2="398" stroke="#f1f5f9" stroke-width="1"/>
+<rect x="228.6" y="388" width="34.5" height="20" rx="3" fill="#1d4ed8" opacity="0.88" stroke="#111" stroke-width="0.5"/>
+<text x="245.9" y="385" text-anchor="middle" font-size="8.6" font-weight="bold" fill="#1d4ed8">W. Scrubs</text>
+<rect x="362.7" y="388" width="30.3" height="20" rx="3" fill="#1d4ed8" opacity="0.88" stroke="#111" stroke-width="0.5"/>
+<text x="377.9" y="385" text-anchor="middle" font-size="8.6" font-weight="bold" fill="#1d4ed8">Pentonville</text>
+<text x="205" y="442" text-anchor="end" font-size="11" font-weight="bold" fill="#dc2626">H. Warrick (1407-00)</text>
+<line x1="215" y1="438" x2="1045" y2="438" stroke="#f1f5f9" stroke-width="1"/>
+<rect x="370.8" y="428" width="30.5" height="20" rx="3" fill="#dc2626" opacity="0.88" stroke="#111" stroke-width="0.5"/>
+<text x="386.0" y="425" text-anchor="middle" font-size="8.6" font-weight="bold" fill="#dc2626">W. Scrubs</text>
+<rect x="405.6" y="428" width="133.4" height="20" rx="3" fill="#dc2626" opacity="0.88" stroke="#111" stroke-width="0.5"/>
+<text x="472.3" y="441.5" text-anchor="middle" font-size="9.2" font-weight="bold" fill="#fff">Parkhurst (5y ps)</text>
+<rect x="561.0" y="428" width="108.0" height="20" rx="3" fill="#dc2626" opacity="0.88" stroke="#111" stroke-width="0.5"/>
+<text x="615.0" y="441.5" text-anchor="middle" font-size="9.2" font-weight="bold" fill="#fff">Parkhurst (3y ps)</text>
+<rect x="677.0" y="428" width="128.5" height="20" rx="3" fill="#dc2626" opacity="0.88" stroke="#111" stroke-width="0.5"/>
+<text x="741.3" y="441.5" text-anchor="middle" font-size="9.2" font-weight="bold" fill="#fff">Wakefield</text>
+<rect x="815.3" y="428" width="201.1" height="20" rx="3" fill="#dc2626" opacity="0.88" stroke="#111" stroke-width="0.5"/>
+<text x="915.8" y="441.5" text-anchor="middle" font-size="9.2" font-weight="bold" fill="#fff">Camp Hill</text>
+<text x="205" y="482" text-anchor="end" font-size="11" font-weight="bold" fill="#c2410c">W. Jennings / Field (319-02)</text>
+<line x1="215" y1="478" x2="1045" y2="478" stroke="#f1f5f9" stroke-width="1"/>
+<rect x="423.8" y="468" width="36.6" height="20" rx="3" fill="#c2410c" opacity="0.88" stroke="#111" stroke-width="0.5"/>
+<text x="442.1" y="465" text-anchor="middle" font-size="8.6" font-weight="bold" fill="#c2410c">W. Scrubs</text>
+<rect x="633.6" y="468" width="77.8" height="20" rx="3" fill="#c2410c" opacity="0.88" stroke="#111" stroke-width="0.5"/>
+<text x="672.5" y="481.5" text-anchor="middle" font-size="9.2" font-weight="bold" fill="#fff">Dartmoor</text>
+<text x="205" y="522" text-anchor="end" font-size="11" font-weight="bold" fill="#15803d">H. O. Newton (2239-07)</text>
+<line x1="215" y1="518" x2="1045" y2="518" stroke="#f1f5f9" stroke-width="1"/>
+<rect x="621.1" y="508" width="43.1" height="20" rx="3" fill="#15803d" opacity="0.88" stroke="#111" stroke-width="0.5"/>
+<text x="642.6" y="505" text-anchor="middle" font-size="8.6" font-weight="bold" fill="#15803d">W. Scrubs</text>
+<polygon points="795.0,472 800.0,478 795.0,484 790.0,478" fill="#c2410c" stroke="#111" stroke-width="0.7"/>
+<polygon points="804.7,472 809.7,478 804.7,484 799.7,478" fill="#c2410c" stroke="#111" stroke-width="0.7"/>
+<text x="805.9" y="466" text-anchor="middle" font-size="8.6" font-weight="bold" fill="#c2410c">2nd/3rd lic. releases</text>
+<text x="540" y="592" text-anchor="middle" font-size="10" fill="#475569">Shaded bands mark inclusive simultaneous custody: blue = Balfour&#x2013;Warrick (236 d); red = Warrick&#x2013;Jennings/Field (388 d, 376 d, 364 d; Newton also overlaps 456 d &amp; 324 d).</text>
+<text x="540" y="608" text-anchor="middle" font-size="9.5" fill="#64748b">Diamonds mark revoked-licence release dates (rhc101944, rhc103643; recommittal dates unrecorded). All North London disproofs verified invariant under adversarial MM-DD-YY perturbation.</text>
+</svg>

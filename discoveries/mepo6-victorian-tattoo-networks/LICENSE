@@ -1,0 +1,11 @@
+# Licensing — `mepo6_tattoo_network_release_v2`
+
+This release combines original verification/plotting code with derived archival data extracts and prose:
+
+1. **Derived archival extracts, tables, figure, and manuscript prose** (`primary_mepo6_records.csv`, `fas_baker_clarke_anomaly.csv`, `gate_g4_known_pairs_fixture.json`, `verification_receipts.json`, `FIG1_mepo6_tattoo_network.svg`, `MANUSCRIPT.md`, `CLAIM.md`):
+   Licensed under **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** — https://creativecommons.org/licenses/by-nc/4.0/ — in compliance with the upstream Digital Panopticon / University of Sheffield ORDA licence (`mepo6_readme.txt`, `tattoos_readme.txt`: CC BY-NC 4.0).
+
+2. **Original Python scripts** (`verify_mepo6_network.py`, `make_fig1_svg.py`):
+   Licensed under the **MIT License** (Copyright (c) 2026 Edd Withers):
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy of these scripts to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies, subject to retaining this copyright and permission notice. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

@@ -1,0 +1,69 @@
+{
+  "negative_controls": [
+    {
+      "id": "K-24107",
+      "artist": "Thomas Gainsborough",
+      "title": "Georgiana, Duchess of Devonshire",
+      "apparent_conflict": "1921-1922 Knoedler sale to Andrew W. Mellon ($72,000) vs NGA 1937.1.93 Duveen/Mellon 1924-1925 provenance",
+      "resolution": "REJECTED (False Match). Getty K-24107 explicitly carries Present Loc Acc = 1970.17.119 (a different NGA portrait, now attributed to Gainsborough Dupont), not 1937.1.93.",
+      "rosetta_handle": "http://hdl.handle.net/10020/2012m54_fl4156679"
+    },
+    {
+      "id": "K-12526",
+      "artist": "Constant Troyon",
+      "title": "Cows at water place (Stock #8804, May 1899 -> W.A. Clark, $10,500)",
+      "apparent_conflict": "Getty tentatively notes Present Loc Acc = 2014.136.50 (\"possibly\"); NGA provenance omits Knoedler.",
+      "resolution": "UNRESOLVABLE FROM STOCK BOOK ALONE. Direct visual inspection of Getty IIIF scan FL4155675.jpg (Stock Book 5, p. 8, row 16) confirms NO dimensions are written on the 1899 ledger row, preventing dimensional identification.",
+      "rosetta_handle": "http://hdl.handle.net/10020/2012m54_fl4155675"
+    },
+    {
+      "id": "K-27497 / K-26605",
+      "artist": "Georges Seurat",
+      "title": "Etude pour L'Ile de la Grande Jatte (1928/1929 -> 1936, Alex Reid & Lefevre)",
+      "apparent_conflict": "Matches NGA 1970.17.81 within 0.23-0.34 cm and names Reid & Lefevre.",
+      "resolution": "REJECTED (Multi-Sketch Ambiguity). NGA provenance footnote [1] explicitly records that Reid & Lefevre handled several La Grande Jatte oil sketches of identical cigar-box panel dimensions; cannot be uniquely assigned to 1970.17.81.",
+      "rosetta_handle": "http://hdl.handle.net/10020/2012m54_fl4156440"
+    },
+    {
+      "id": "K-22657 / K-22658 / K-24016 (companion portrait cross-pairs)",
+      "artist": "Gilbert Stuart",
+      "title": "Sir Robert Liston / Lady Liston / Sir John Dick",
+      "apparent_conflict": "Same-size (24x29 in; 28x36 in) companion portraits bought by the same collector trigger cross-matches in naive dimension+buyer matching.",
+      "resolution": "DEDUPLICATED. Kept exact sitter matches only (K-22657 -> 1957.10.1 Robert Liston; K-22658 -> 1960.12.1 Henrietta Marchant Liston; K-24016 -> 1954.1.10 Sir John Dick) and dropped the 3 cross-paired portrait mismatches.",
+      "rosetta_handle": "http://hdl.handle.net/10020/2012m54_fl4156200"
+    }
+  ],
+  "legros_primary_ink_transcription": {
+    "getty_pi_id": "K-29203",
+    "stock_book": 8,
+    "page": 217,
+    "row": 3,
+    "stock_number": "A2434",
+    "artist_ink": "A. Legros",
+    "title_ink": "Hampstead Heath",
+    "dims_ink_in": "24 x 16",
+    "dims_cm_converted": [
+      60.96,
+      40.64
+    ],
+    "purchase_source_ink": "Parke-Bernet Galleries Inc",
+    "purchase_date_ink": "Nov 21, 1941",
+    "purchase_price_usd": 100,
+    "sale_date_ink": "Nov 1941",
+    "buyer_ink": "Geo. M. Adams",
+    "sale_price_usd": 110,
+    "folio_ink": 316,
+    "annotation_ink": "Paid (red ink + red check mark)",
+    "nga_accession": "1963.1.1",
+    "nga_object_id": 46439,
+    "nga_dims_cm": [
+      40.4,
+      61.1
+    ],
+    "nga_dims_in": "15 7/8 x 24 1/16",
+    "dim_delta_cm": 0.24,
+    "nga_published_provenance": "(A. Luscombe Carroll [The Carroll Galleries], London); (sale, American Art Association-Anderson Galleries, New York, 10-11 May 1933, no. 137). George Matthew Adams [1878-1962], New York; bequest 1963 to NGA.",
+    "rosetta_handle": "http://hdl.handle.net/10020/2012m54_fl4156595",
+    "iiif_info_url": "https://rosettaapp.getty.edu/iiif/2/FL4156595.jpg/info.json"
+  }
+}

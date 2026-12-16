@@ -1,49 +1,50 @@
 # VeritasX
 
-**Open maths problems, worked patiently and checked hard.**
+**Independent open-data research across astronomy, art provenance, historical record-linking and mathematics — worked patiently, checked hard, published honestly.**
 
-VeritasX is a maths-focused fork of [Veritas / V3R1T4S](https://github.com/elder-plinius/V3R1T4S) by Pliny, adapted to pursue open mathematical problems in four budget-controlled lanes. It combines AI assistance, executable experiments and independent checks. The X marks a commitment to a sustained hobby, including paying for useful compute or stronger models when the question justifies it—not spending for spectacle.
+VeritasX is an independent research programme run by **Edd Withers** ([ORCID: 0009-0003-1069-2928](https://orcid.org/0009-0003-1069-2928)) with AI research assistance from Theon. It combines executable experiments, primary-source archival verification, deterministic standalone verifiers and adversarial pre-release audits across four active research domains:
 
-Adapted and maintained by Edd Withers with AI assistance from Theon, his research operator. Theon is not a required persona or dependency: other users can bring their own agents and equipment.
+- **Astronomy (Gaia DR4):** Deblending compact open-cluster candidates and verifying astrometric/photometric distinctiveness against public catalogues.
+- **Art Provenance:** Deterministic cross-archive linking of historic dealer ledgers (Getty Knoedler & Goupil Stock Books) against open museum catalogues (National Gallery of Art, Metropolitan Museum of Art), backed by direct visual verification of original archival ink scans.
+- **Historical Record-Linking:** Calibrated biometric/archival audits of nineteenth- and early-twentieth-century prison registers (The Digital Panopticon / Scotland Yard MEPO 6), enforcing custody-overlap and raw-register kill-checks to separate genuine historical networks from automated false positives.
+- **Mathematics (Foundational Core):** Bounded nightly hunts, exact computations, proof-checked exclusions and honest dead-angle dossiers on open combinatorial and number-theoretic problems.
+
+## Published Discoveries & Open-Data Releases
+
+Every VeritasX release ships with a standalone read-only verifier, byte-deterministic vector figure generator, SHA-256 manifest, explicit negative controls and an independent adversarial pre-release audit:
+
+| Release | Domain | Headline Verified Result | Zenodo DOI | Repo Path |
+|---|---|---|---|---|
+| **Dano 1 / `J0120.5+6323`** | Astronomy (Gaia DR4) | Compact, OB-anchored open-cluster candidate deblended from the halo of UBC 1216 in Cassiopeia | [10.5281/zenodo.25291091](https://doi.org/10.5281/zenodo.25291091) | [`discoveries/dano1-j0120.5+6323`](discoveries/dano1-j0120.5+6323) |
+| **Getty Knoedler × NGA & Met Provenance Linkages (`v1.0.1`)** | Art Provenance | Primary-ink-verified missing provenance bridge for Alphonse Legros, *Hampstead Heath* (`NGA 1963.1.1` ← Knoedler `K-29203` / `#A2434`, 21 Nov 1941, `Δ = 0.24 cm`) + 39 unlinked Getty museum linkages (`median Δ = 0.34 cm`) + 4 negative controls | [10.5281/zenodo.25307899](https://doi.org/10.5281/zenodo.25307899) | [`discoveries/knoedler-provenance-nga-met`](discoveries/knoedler-provenance-nga-met) |
+| **Scotland Yard MEPO 6 Reciprocal Tattoo Networks (`v2.0.0`)** | Historical Records | Gate G4 calibration (`74,309` tattooed exams), 4 failure modes of historical biometric matching, custody-overlap disproof (`388 / 376 / 364` d) and 2 custody-verified reciprocal prison tattoo networks in North London & Manchester (`135,996` MEPO 6 rows; `CC BY-NC 4.0` + `MIT`) | [10.5281/zenodo.25307903](https://doi.org/10.5281/zenodo.25307903) | [`discoveries/mepo6-victorian-tattoo-networks`](discoveries/mepo6-victorian-tattoo-networks) |
 
 ## Four execution lanes, one evidence standard
 
-These lanes describe how work is allocated, not four levels of mathematical certainty. Faster execution never upgrades a claim by itself.
+These execution lanes describe how compute and budget are allocated, not four levels of certainty. Faster execution never upgrades a claim by itself.
 
 | Lane | Purpose | Methods and equipment | Entry and stopping rules |
 |---|---|---|---|
 | **Slow** | Build knowledge cheaply and consistently. | Bounded routine hunts; current-source checks; small exact experiments; known-case calibration; dossiers of failed approaches and reusable tools. Cheap models and spare local capacity. | Fixed run/model budget; machine guards; save evidence and carry only justified next steps. |
-| **Fast** | Investigate a specific worthwhile lead. | Time-boxed sprints; independent implementations; adversarial derivation; necessary-condition arguments; small scaling pilots. Usually local cores; approved pro-tier reviewers for authorised promising leads. | Exact question and success test first; preregister experiments; checkpoints, caps and honest failure states. No implicit rental or frontier authority. |
-| **Super-fast** | Complete a measured computational workload that benefits from more hardware. | Owned spare cores or explicitly approved rented CPU/GPU machines, chosen for the actual algorithm. Partitioned non-overlapping work, immutable input hashes, restartable ledgers, resource telemetry and independently checkable outputs. | Benchmark first; approve a total spending/resource cap; include verification, storage, transfer and close-out costs; stop at cap or completion; retire rentals and verify deletion. More cores do not fix a bad reduction. |
-| **Ultra-fast** | Apply specifically authorised frontier reasoning to an appropriate high-value bottleneck. | Intensive proof critique, synthesis or the final pre-submission audit of a confirmed claim; combine with executable verification rather than treating a model verdict as proof. Hardware can remain modest if reasoning is the bottleneck. | This is an operating concept, not an always-on autonomous lane. Frontier access requires explicit authorisation for its exact purpose. Under the current standing policy it is reserved for the final pre-submission check of a confirmed claim unless the owner explicitly changes that policy. |
+| **Fast** | Investigate a specific worthwhile lead. | Time-boxed sprints; independent implementations; primary-source checks; adversarial falsification; small scaling pilots. Usually local cores; approved pro-tier reviewers for authorised promising leads. | Exact question and success test first; preregister experiments; checkpoints, caps and honest failure states. |
+| **Super-fast** | Complete a measured computational workload that benefits from more hardware. | Owned spare cores or explicitly approved rented CPU/GPU machines, chosen for the actual algorithm. Partitioned non-overlapping work, immutable input hashes and independently checkable outputs. | Benchmark first; approve a total spending/resource cap; stop at cap or completion; retire rentals and verify deletion. |
+| **Ultra-fast** | Apply specifically authorised frontier reasoning to an appropriate high-value bottleneck. | Intensive critique, synthesis or the final pre-submission reputational audit of a confirmed claim; always combined with executable verification rather than treating a model verdict as proof. | Explicitly authorised per release; never an always-on autonomous spend lane. |
 
-Super-fast and ultra-fast are different resources, not a mandatory ladder: some hard computations need no frontier model; some useful arguments need no rented machine. Renting can also be justified for a capped remote benchmark when local feasibility is still unknown, provided that uncertainty and cost ceiling are explicit.
+## Evidence and release principles
 
-## Choosing targets
+1. **Name the question and check prior art first.** Read original catalogues, ledgers and primary scans — never rely on search snippets alone.
+2. **Freeze criteria and test negative controls.** Every statistical or archival matcher must report calibration controls and explicit false-positive rejections alongside positives.
+3. **Executable verification over prose.** Every claim ships with a read-only deterministic verifier and SHA-256 manifest. A checker pass alone does not establish novelty; AI review is not human peer review.
+4. **Honest negatives count.** Disproved leads, ambiguous scans and dead angles are published openly rather than buried.
+5. **Owner approval on every outward release.** Nothing publishes or leaves the machine without explicit approval of the exact package; private workspace configuration and personal details stay strictly local.
 
-1. **Name the question and its current frontier.** Read original definitions, current records and exact parameter ranges. Check revisions, pending verified contributions and adjacent papers—not just search snippets.
-2. **Set the novelty gate before scaling.** A sound result can still be old. Read full original arguments and intermediate lemmas where they could cover the claim. If a material paper is unread, record the gap and keep novelty unresolved. An open whole conjecture does not imply every subcase is open.
-3. **Prefer leverage over spectacle.** Prioritise important, bounded questions with affordable independent checks, reusable tooling and a plausible mathematical or computational opening. Seek general reductions when they can replace brute force. Do not pick a target merely because many cores are available.
-4. **Freeze before measuring.** State the criterion, normal forms, completeness argument, controls, thresholds, resource cap and stopping conditions. A statistical/search claim needs appropriate null controls; an exact proof needs justified exact checking rather than invented significance.
-5. **Measure before buying.** Test a small honest workload and report unknown scaling as unknown. Estimate memory, proof/checking cost and coverage as well as runtime. No rental is promised before an actual workload exists.
-6. **Keep what failed.** Preserve dead angles with reasons, unresolved leads and reusable evaluators. Do not repeatedly rediscover the same obstruction or pursue an obsolete record.
+## What this repository contains
 
-## Evidence and release
+- **`discoveries/`** — VeritasX's own audited, standalone, Zenodo-archived research releases (`dano1-j0120.5+6323`, `knoedler-provenance-nga-met`, `mepo6-victorian-tattoo-networks`).
+- **Inherited upstream kit & history** — Preserved Git history and upstream directories (`kit/`, `known-knowns/`, `known-unknowns/`, `bank/`, `TROPHY_CASE.md`) retained from the original fork; inherited upstream results are **not** a VeritasX trophy count. Local orchestration and private workspace tooling remain on-machine.
 
-- Preserve the upstream kit's mechanical gates and independent-review requirements. A checker PASS alone does not establish truth or novelty.
-- Independent reproduction, criterion review and prior-art review have different roles. A panel must be fresh, scoped and honest about unresolved conditions. AI review is not human peer review.
-- Separate exploratory leads, internal confirmation, draft submissions, external verification and community acceptance. A merged PR is not automatically mathematical endorsement.
-- No publication without the owner's approval of the exact outward package. Private research, credentials, account details and raw personal configuration stay out of public exports.
-- Keep proof coverage, source provenance, review history and corrections with the actual reviewed bytes. Never rewrite old verdicts to manufacture a pass.
+---
 
-## What this repository contains today
+### Upstream lineage & licensing
 
-This is the renamed existing upstream fork, preserving Git history and contribution branches. The original kit and its results are inherited upstream work; they are **not** a VeritasX trophy count. Our custom orchestration, dashboards and local operating machinery are not yet fully exported or offered as a turnkey installation. The lane model documents the working approach and explicit policy boundaries, not a claim that all four lanes are packaged automation.
-
-A clean reusable machinery export requires privacy/security review, tests and the applicable release gate. Do not clone this repository expecting access to the operator's private workspace or services.
-
-## Roots and licensing
-
-VeritasX builds on the original Veritas/V3R1T4S project. Retain its authors' credit and third-party acknowledgements. Existing code is governed by [AGPL-3.0](LICENSE) and documentation/data by CC BY 4.0, with details and exceptions in [LICENSING.md](LICENSING.md) and [LICENSE-DATA](LICENSE-DATA). Renaming is not endorsement by upstream, and this description does not reattribute inherited research results.
-
-Modified fork introduction prepared 28 November 2026. Existing submitted research packages and historical source titles remain unchanged.
+*VeritasX began as a fork of [Veritas / V3R1T4S](https://github.com/elder-plinius/V3R1T4S) by Pliny, whose open-problem kit inspired its mechanical evidence gates, and has since evolved into an independent multi-domain research programme shipping its own releases via Zenodo and domain-appropriate channels. Retain upstream authors' credit and third-party acknowledgements. Repository code is governed by [AGPL-3.0](LICENSE) and documentation/data by CC BY 4.0 unless a specific release directory carries its own `LICENSE` file (e.g. `discoveries/mepo6-victorian-tattoo-networks/LICENSE`, dual-licensed `CC BY-NC 4.0` for derived Digital Panopticon extracts + `MIT` for original Python scripts, in compliance with upstream University of Sheffield ORDA terms). See [LICENSING.md](LICENSING.md) and [LICENSE-DATA](LICENSE-DATA).*

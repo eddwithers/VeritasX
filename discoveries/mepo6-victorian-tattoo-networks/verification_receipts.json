@@ -1,0 +1,159 @@
+{
+  "dataset_provenance": {
+    "source": "The Digital Panopticon / University of Sheffield ORDA",
+    "upstream_licence": "CC BY-NC 4.0 (Non-Commercial; per mepo6_readme.txt and tattoos_readme.txt)",
+    "convict_descriptions_sha256": "636a11a06c7d19ccae105c75705fdf963cac9b7a3effa5b8668f5f3ffbc715eb",
+    "mepo6_rhc_sha256": "e850d4e77cbfd94c44070a62c5c614e6cbf8683a2bc5693f89970574ba8325f3",
+    "mepo6_total_rows_parsed": 135996,
+    "mepo6_w_salmon_marks_occurrences": 4,
+    "mepo6_a_balfour_marks_occurrences": 2
+  },
+  "gate_g4_calibration": {
+    "corpus_counts": {
+      "total_exams": 241207,
+      "total_unique_life_ids": 193460,
+      "hastattoo_y_exams": 75448,
+      "hastattoo_y_unique_life_ids": 57790,
+      "parsed_digest_exams": 74309,
+      "parsed_digest_unique_life_ids": 57032,
+      "multi_exam_tattooed_life_ids": 9370
+    },
+    "calibration": {
+      "n_known_pairs": 1000,
+      "median_shared_features": 0.0,
+      "mean_shared_features": 0.994,
+      "zero_shared_fraction": 0.55,
+      "recall_4plus_gate": 0.074,
+      "n_recall_4plus": 74,
+      "unilateral_side_flip_count": 33,
+      "unilateral_side_flip_rate": 0.033,
+      "raw_opposite_side_count": 62,
+      "raw_opposite_side_rate": 0.062
+    },
+    "null_control": {
+      "n_random_pairs_tested": 9127,
+      "max_shared_features": 3,
+      "p99_shared_features": 1.0,
+      "fpr_4plus_gate": 0.0,
+      "n_fp_4plus": 0
+    }
+  },
+  "social_graph_summary": {
+    "extraction_pattern": "\\b([A-Z])\\.\\s*([A-Z]{5,15})\\b (Initial. Surname)",
+    "strict_rare_filter": "surname length 5..15, excluding 108 common British surnames, <= 5 MEPO 6 officeNo components -> 1 unique reciprocal dyad: North London Balfour <-> Warrick (2 raw component pairs because rhc36460 officeNo=1729 predates NNNN-YY canonicalisation, linked to rhc50603 568-00 via Remarks: See office No. 1729\u201496)",
+    "relaxed_filter": "lifting the common-surname stoplist and raising component frequency cap to <= 25 across all 135,996 rows reveals a second custody-verified reciprocal Initial. Surname dyad: Manchester Walter Connor / William Thompson (2301-02) <-> William Mills (991-07)",
+    "verified_reciprocal_dyads": 2
+  },
+  "custody_overlaps_inclusive_days": [
+    {
+      "network": "North London",
+      "pair": "Harry Warrick/Stanley (rhc65721, 1407-00) vs William Jennings/John Field (rhc57262, 319-02)",
+      "interval_a": [
+        "1900-07-07",
+        "1904-05-16",
+        "Parkhurst"
+      ],
+      "interval_b": [
+        "1901-01-15",
+        "1902-02-06",
+        "Wormwood Scrubs"
+      ],
+      "inclusive_days": 388,
+      "mm_dd_yy_adversarial_min_days": 504
+    },
+    {
+      "network": "North London",
+      "pair": "Harry Warrick/Stanley (rhc82731, 1407-00) vs William Jennings/John Field (rhc88841, 319-02)",
+      "interval_a": [
+        "1905-01-03",
+        "1908-02-18",
+        "Parkhurst"
+      ],
+      "interval_b": [
+        "1907-02-08",
+        "1909-05-10",
+        "Dartmoor"
+      ],
+      "inclusive_days": 376,
+      "mm_dd_yy_adversarial_min_days": 201
+    },
+    {
+      "network": "North London",
+      "pair": "Harry Warrick/Stanley (rhc103446, 1407-00) vs William Jennings/John Field (rhc88841, 319-02)",
+      "interval_a": [
+        "1908-05-12",
+        "1912-01-29",
+        "Wakefield"
+      ],
+      "interval_b": [
+        "1907-02-08",
+        "1909-05-10",
+        "Dartmoor"
+      ],
+      "inclusive_days": 364
+    },
+    {
+      "network": "North London",
+      "pair": "Alfred Henry L. Balfour (rhc50603, 568-00) vs Harry Warrick/Stanley (rhc51385, 1407-00)",
+      "interval_a": [
+        "1899-04-10",
+        "1900-02-24",
+        "Pentonville"
+      ],
+      "interval_b": [
+        "1899-07-04",
+        "1900-05-22",
+        "Wormwood Scrubs"
+      ],
+      "inclusive_days": 236
+    },
+    {
+      "network": "North London",
+      "pair": "Henry Oliver Newton (rhc82127, 2239-07) vs Harry Warrick/Stanley (rhc82731, 1407-00)",
+      "interval_a": [
+        "1906-09-29",
+        "1907-12-28",
+        "Wormwood Scrubs"
+      ],
+      "interval_b": [
+        "1905-01-03",
+        "1908-02-18",
+        "Parkhurst"
+      ],
+      "inclusive_days": 456,
+      "mm_dd_yy_adversarial_min_days": 456
+    },
+    {
+      "network": "North London",
+      "pair": "Henry Oliver Newton (rhc82127, 2239-07) vs William Jennings/John Field (rhc88841, 319-02)",
+      "interval_a": [
+        "1906-09-29",
+        "1907-12-28",
+        "Wormwood Scrubs"
+      ],
+      "interval_b": [
+        "1907-02-08",
+        "1909-05-10",
+        "Dartmoor"
+      ],
+      "inclusive_days": 324,
+      "mm_dd_yy_adversarial_min_days": 149
+    },
+    {
+      "network": "Manchester",
+      "pair": "Walter Connor / William Thompson (rhc94534, 2301-02) vs William Mills (rhc97391, 991-07)",
+      "interval_a": [
+        "1909-10-11",
+        "1910-05-27",
+        "Nottingham"
+      ],
+      "interval_b": [
+        "1910-02-09",
+        "1910-12-03",
+        "Manchester"
+      ],
+      "inclusive_days": 108
+    }
+  ],
+  "baker_clarke_external_metadata_note": "Trial date (5 August 1826, Somerset Assizes), arrival date (9 October 1827), and TALIS identifiers (NAME_INDEXES:1370502 / 1381087) derive from the linked Digital Panopticon life-archive pages referenced in the url column of fas_baker_clarke_anomaly.csv."
+}
