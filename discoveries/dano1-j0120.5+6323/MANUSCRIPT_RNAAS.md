@@ -1,9 +1,9 @@
 # Gaia DR4 Deblends a Compact, OB-Anchored Open Cluster Candidate (`Dano 1` / `J0120.5+6323`) from the Halo of UBC 1216 in Cassiopeia
 
-**Edd Withers**$^{1}$  
+**Edd Withers**$^{1}$ ([ORCID: 0009-0003-1069-2928](https://orcid.org/0009-0003-1069-2928))  
 $^{1}$Independent Researcher, United Kingdom  
 
-**Target:** *Research Notes of the AAS* (RNAAS) + Zenodo open-data archive (`[DOI TBD]`)  
+**Target:** *Research Notes of the AAS* (RNAAS) + Zenodo open-data archive (`https://doi.org/10.5281/zenodo.25291091`)  
 **Designation:** `Dano 1` (`J0120.5+6323`, IAU truncated J2000; 2026 December 16)  
 
 ---
@@ -42,7 +42,7 @@ The brightest core star ($r = 0.59'$) is **LS I +63 141** (Hardorp et al. 1959; 
 
 ## Acknowledgements & Data Availability
 
-Uses ESA *Gaia* (DR3/DR4), SIMBAD, VizieR, 2MASS, and UCC. Automated scripting and adversarial checks used AI assistance (Hermes/VeritasX; Gemini 4 Neon, Gemini 4 Carbon, GPT-5.4-mini); all statistics and plots reproduce deterministically from ESA Gaia TAP via `verify_j0120_6323.py` with `core_members.csv` and receipts on Zenodo (`[DOI TBD]`).
+Uses ESA *Gaia* (DR3/DR4), SIMBAD, VizieR, 2MASS, and UCC. Automated scripting and adversarial checks used AI assistance (Hermes/VeritasX; Gemini 4 Neon, Gemini 4 Carbon, GPT-5.4-mini); all statistics and plots reproduce deterministically from ESA Gaia TAP via `verify_j0120_6323.py` with `core_members.csv` and receipts on Zenodo (`10.5281/zenodo.25291091`).
 
 ## References
 

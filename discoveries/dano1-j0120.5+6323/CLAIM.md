@@ -1,7 +1,7 @@
 # CLAIM — Gaia DR4 Open Cluster Candidate `Dano 1` (`J0120.5+6323`, Cassiopeia)
 
 - **Status:** `HIGH-CONFIDENCE OPEN CLUSTER CANDIDATE` (provisional designation `Dano 1` proposed alongside IAU truncated coordinates `J0120.5+6323`, named for the author's dog; deblended from the Gaia DR3 outer halo of `UBC 1216`; awaits spectroscopic RVs, formal PARSEC/MIST isochrone fit, and Jacobi tidal-radius check before confirmed bound-cluster designation)
-- **Author:** Edd Withers (with AI research assistance acknowledged)
+- **Author:** Edd Withers (`ORCID: 0009-0003-1069-2928`, with AI research assistance acknowledged)
 - **Coordinates (ICRS / Galactic):** $\alpha = 20.1377^\circ$, $\delta = +63.3992^\circ$ ($01^{\mathrm{h}}20^{\mathrm{m}}33.05^{\mathrm{s}}, +63^\circ 23' 57.1''$, IAU truncated `J0120.5+6323`); $\ell = 126.1843^\circ$, $b = +0.7127^\circ$ (strictly outside Gaia Collaboration, Castro-Ginard et al. 2026 anti-centre PV band $\ell \in [140^\circ, 240^\circ]$)
 
 ## Summary of Verified Quantitative Evidence (`verify_j0120_6323.py`)
