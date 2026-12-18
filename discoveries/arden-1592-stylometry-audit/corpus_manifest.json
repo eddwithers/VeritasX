@@ -1,0 +1,332 @@
+[
+  {
+    "tcp": "A02125",
+    "author": "Greene",
+    "title": "Orlando_Furioso",
+    "year": 1594,
+    "role": "train",
+    "bytes": 135060,
+    "sha256": "6b05c56b8cd665ff18da51a0d889fc512a21bd6fe254992a1bfcadd35e56bc37",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A02127",
+    "author": "Greene",
+    "title": "Friar_Bacon_and_Bungay",
+    "year": 1594,
+    "role": "train",
+    "bytes": 239305,
+    "sha256": "66568c6f72a2b81f225b953d0a5c0e36a398c7af9c92c4f64e4f96d5bbd4b6b4",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A02168",
+    "author": "Greene",
+    "title": "James_IV",
+    "year": 1598,
+    "role": "train",
+    "bytes": 254329,
+    "sha256": "f0afc37d4207473ae017dc99f5cd06f4d8a1cfccec5a1f2d0ed43321e127c169",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A02091",
+    "author": "Greene",
+    "title": "Alphonsus",
+    "year": 1599,
+    "role": "train",
+    "bytes": 144267,
+    "sha256": "e385d506abeb76bb84fc38b9be7670887b43236653a437f10e4f166a23eb687a",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A04942",
+    "author": "Kyd",
+    "title": "Spanish_Tragedy_Q1",
+    "year": 1592,
+    "role": "train",
+    "bytes": 284835,
+    "sha256": "0e4fdd6230b67c766384c1a1fd9affcd6f7795a1ef2cd6012d347d0f197f17f7",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A01500",
+    "author": "Kyd",
+    "title": "Cornelia",
+    "year": 1594,
+    "role": "train",
+    "bytes": 171175,
+    "sha256": "35388f2dbfa3393875fbe2c48621573b090e64e48265fcfea45b13b1003808cf",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A12578",
+    "author": "Kyd_disputed",
+    "title": "Solyman_and_Perseda",
+    "year": 1592,
+    "role": "benchmark",
+    "bytes": 235733,
+    "sha256": "bc605b88957470f8c97b5ef2a17738da844c9b97da0fb97f5742a4df96d5d180",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A06583",
+    "author": "Lyly",
+    "title": "Campaspe",
+    "year": 1584,
+    "role": "train",
+    "bytes": 167456,
+    "sha256": "a1d8c9b67a38e5ef62238babf97361bb2178a457cf7cd21c9c2a473671e2ab14",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A06589",
+    "author": "Lyly",
+    "title": "Endymion",
+    "year": 1591,
+    "role": "train",
+    "bytes": 212819,
+    "sha256": "5238a59b58d2971222776b191f7f61e9e404194dc49ece01f678a9986b703283",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A06619",
+    "author": "Lyly",
+    "title": "Gallathea",
+    "year": 1592,
+    "role": "train",
+    "bytes": 154903,
+    "sha256": "1e28bcac2926189b601471447c6fb25dcb1608f0a0d0d548a1349e7c0f5d4b77",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A06621",
+    "author": "Lyly",
+    "title": "Midas",
+    "year": 1592,
+    "role": "train",
+    "bytes": 167093,
+    "sha256": "3bcf3da923e42d87bcd3d4c60a619172cf449a7d973790a3688866ed726e7988",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A06622",
+    "author": "Lyly",
+    "title": "Mother_Bombie",
+    "year": 1594,
+    "role": "train",
+    "bytes": 213199,
+    "sha256": "b92d9645fd50a5d52e5e1ca0a549a52876ae7cbd710d1a08112040c64539873d",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A07004",
+    "author": "Marlowe",
+    "title": "Tamburlaine_1_2",
+    "year": 1590,
+    "role": "train",
+    "bytes": 478501,
+    "sha256": "53c535a59d7ed7d4ea31ea172f342bcccd210af96c1cab23bd652950fb9c5f12",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A07003",
+    "author": "Marlowe",
+    "title": "Massacre_at_Paris",
+    "year": 1594,
+    "role": "train_allde_ctrl",
+    "bytes": 131182,
+    "sha256": "9c79d9c93d11e44e98eb9aa43d60b61716bd409852364f3367068bce21e373e2",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A07018",
+    "author": "Marlowe",
+    "title": "Edward_II",
+    "year": 1594,
+    "role": "train",
+    "bytes": 275011,
+    "sha256": "930736501956c116eeb7bc22039176862086999d0f334d18793bc981e95652db",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A07009",
+    "author": "Marlowe",
+    "title": "Doctor_Faustus_A",
+    "year": 1604,
+    "role": "train",
+    "bytes": 165369,
+    "sha256": "247c57e25a9e2075e6ed0a59f383a4b8a3487a03298cfc080eebc7ffc4be9361",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A06991",
+    "author": "Marlowe",
+    "title": "Jew_of_Malta",
+    "year": 1633,
+    "role": "train_late",
+    "bytes": 264959,
+    "sha256": "de7d6e421208fc6ea602517791fd6ecdb6218587f06e34b1b58f3a080579793b",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A09224",
+    "author": "Peele",
+    "title": "Edward_I",
+    "year": 1593,
+    "role": "train",
+    "bytes": 329844,
+    "sha256": "e352942bf69d2be1ebbbe595040f903a9bd08853129d49d6616994b7f43fad52",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A09221",
+    "author": "Peele",
+    "title": "Battle_of_Alcazar",
+    "year": 1594,
+    "role": "train_allde_ctrl",
+    "bytes": 123090,
+    "sha256": "24d173806e6788d311c11aea068b088d2cd8abde38238108f143d7f239797448",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A09232",
+    "author": "Peele",
+    "title": "Old_Wives_Tale",
+    "year": 1595,
+    "role": "train",
+    "bytes": 97092,
+    "sha256": "2c4869683721dbe4c4d7d01e20fa6d59e992550b5c528fc5ac129fbcd719d287",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A09228",
+    "author": "Peele",
+    "title": "David_and_Bethsabe",
+    "year": 1599,
+    "role": "train",
+    "bytes": 175986,
+    "sha256": "d0c0676e385a028f36833dea9c6651033c61e9f6f8fac611688b7ce0b7940f85",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A11994",
+    "author": "Shakespeare",
+    "title": "Richard_II_Q1",
+    "year": 1597,
+    "role": "train",
+    "bytes": 274161,
+    "sha256": "9a19982999451c97c8d75490974c89063cfaf378a19d8de5908a155da89577b6",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A12001",
+    "author": "Shakespeare",
+    "title": "Richard_III_Q1",
+    "year": 1597,
+    "role": "train",
+    "bytes": 368103,
+    "sha256": "3743af14e37612d37b1927d96e107755e378dfc742b22fd4121fe027543af228",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A11966",
+    "author": "Shakespeare",
+    "title": "Henry_IV_Part1_Q1",
+    "year": 1598,
+    "role": "train",
+    "bytes": 275851,
+    "sha256": "390ea56f264991638235532302daa7a0bf6be2c1cb4a38148391d47dfd5c66ba",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A68726",
+    "author": "Shakespeare",
+    "title": "Loves_Labours_Lost_Q1",
+    "year": 1598,
+    "role": "train",
+    "bytes": 253177,
+    "sha256": "ba2ad5e7a676403f0a16dae38f5620e0cb4175746a71eb147b77f7986b5e34c1",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A11989",
+    "author": "Shakespeare",
+    "title": "Midsummer_Nights_Dream_Q1",
+    "year": 1600,
+    "role": "train",
+    "bytes": 192501,
+    "sha256": "e437bd27914a1a508ccc68f114d8fff82d784fff19c6e1c931864d084021d40c",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A11991",
+    "author": "Shakespeare",
+    "title": "Much_Ado_Q1",
+    "year": 1600,
+    "role": "train",
+    "bytes": 241492,
+    "sha256": "4093871e5b95faa61f1e68e38ae47af6c33aa17271615883e9660034ad75d30d",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A68727",
+    "author": "Shakespeare",
+    "title": "Merchant_of_Venice_Q1",
+    "year": 1600,
+    "role": "train",
+    "bytes": 216762,
+    "sha256": "7dbcde8111fd7f170cf089887c92463a89a6ca322c582ec69a92f3a9517cd0a2",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A11954",
+    "author": "Shakespeare",
+    "title": "First_Folio_1623",
+    "year": 1623,
+    "role": "train_f1_extract",
+    "bytes": 10436498,
+    "sha256": "77d50ab149976a6b0ccf2edfa8ec157a3894f62e44214f6072d1019968d110b1",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A12017",
+    "author": "Shakespeare_Peele",
+    "title": "Titus_Andronicus_Q1",
+    "year": 1594,
+    "role": "benchmark_coauth",
+    "bytes": 255676,
+    "sha256": "86ec11262b8a2424745374e56132954f9979fdf00419c4f09ce14c6ceca5dbc6",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A20951",
+    "author": "TARGET",
+    "title": "Arden_of_Faversham_Q1",
+    "year": 1592,
+    "role": "target",
+    "bytes": 237278,
+    "sha256": "73301197e0a92a624b57e6ce7ee31e072a0d650bab68ba0039a92fd7a88429bb",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A14822",
+    "author": "Watson_lyric",
+    "title": "Hekatompathia",
+    "year": 1582,
+    "role": "lyric_ctrl",
+    "bytes": 302464,
+    "sha256": "3a6d53027f3451579a7406dc7058888f5ae4813f255e1d2687a26272ddbd4c34",
+    "imprint": "Text Creation Partnership,"
+  },
+  {
+    "tcp": "A14826",
+    "author": "Watson_lyric",
+    "title": "Tears_of_Fancie",
+    "year": 1593,
+    "role": "lyric_ctrl",
+    "bytes": 68603,
+    "sha256": "ea4e0a76d140106aceb1bce4b44720a528bdc4d6f525ea45910389002658c626",
+    "imprint": "Text Creation Partnership,"
+  }
+]

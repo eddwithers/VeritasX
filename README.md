@@ -7,6 +7,7 @@ VeritasX is an independent research programme run by **Edd Withers** ([ORCID: 00
 - **Astronomy (Gaia DR4):** Deblending compact open-cluster candidates and verifying astrometric/photometric distinctiveness against public catalogues.
 - **Art Provenance:** Deterministic cross-archive linking of historic dealer ledgers (Getty Knoedler & Goupil Stock Books) against open museum catalogues (National Gallery of Art, Metropolitan Museum of Art), backed by direct visual verification of original archival ink scans.
 - **Historical Record-Linking:** Calibrated biometric/archival audits of nineteenth- and early-twentieth-century prison registers (The Digital Panopticon / Scotland Yard MEPO 6), enforcing custody-overlap and raw-register kill-checks to separate genuine historical networks from automated false positives.
+- **Early-Modern Literary Stylometry:** Compositor-deconfounded, equal-play-calibrated authorship audits on public-domain EEBO-TCP TEI-XML plays, testing open-set non-candidate rejection and exact finite-population enumeration rather than overclaiming closed-set attributions.
 - **Mathematics (Foundational Core):** Bounded nightly hunts, exact computations, proof-checked exclusions and honest dead-angle dossiers on open combinatorial and number-theoretic problems.
 
 ## Published Discoveries & Open-Data Releases
@@ -18,6 +19,7 @@ Every VeritasX release ships with a standalone read-only verifier, byte-determin
 | **Dano 1 / `J0120.5+6323`** | Astronomy (Gaia DR4) | Compact, OB-anchored open-cluster candidate deblended from the halo of UBC 1216 in Cassiopeia | [10.5281/zenodo.25291091](https://doi.org/10.5281/zenodo.25291091) | [`discoveries/dano1-j0120.5+6323`](discoveries/dano1-j0120.5+6323) |
 | **Getty Knoedler × NGA & Met Provenance Linkages (`v1.0.1`)** | Art Provenance | Primary-ink-verified missing provenance bridge for Alphonse Legros, *Hampstead Heath* (`NGA 1963.1.1` ← Knoedler `K-29203` / `#A2434`, 21 Nov 1941, `Δ = 0.24 cm`) + 39 unlinked Getty museum linkages (`median Δ = 0.34 cm`) + 4 negative controls | [10.5281/zenodo.25307899](https://doi.org/10.5281/zenodo.25307899) | [`discoveries/knoedler-provenance-nga-met`](discoveries/knoedler-provenance-nga-met) |
 | **Scotland Yard MEPO 6 Reciprocal Tattoo Networks (`v2.0.0`)** | Historical Records | Gate G4 calibration (`74,309` tattooed exams), 4 failure modes of historical biometric matching, custody-overlap disproof (`388 / 376 / 364` d) and 2 custody-verified reciprocal prison tattoo networks in North London & Manchester (`135,996` MEPO 6 rows; `CC BY-NC 4.0` + `MIT`) | [10.5281/zenodo.25307903](https://doi.org/10.5281/zenodo.25307903) | [`discoveries/mepo6-victorian-tattoo-networks`](discoveries/mepo6-victorian-tattoo-networks) |
+| ***Arden of Faversham* (Q1, 1592) — Adversarial Stylometry Audit (`v2.0.0`)** | Literary Stylometry (EEBO-TCP) | No authorship attribution claimed; strict inside-fold LOPO ceiling (`88.0%` CD @ 2,000w), matched open-set failure (`0.000` on Lodge & *Locrine*), both controls passing (*Titus* Q1, *Solyman & Perseda*), and exact 55-pair Scene 8 bifurcation (`52/55` CD Kyd-Stage vs `14/55` Zeta / 74.5% Shk) + Scenes 10–13 convergence (`55/55` CD, `40/55` Zeta) across 38 CC0 XMLs (`8.7/10` Gemini Carbon `SHIP`) | [10.5281/zenodo.25400540](https://doi.org/10.5281/zenodo.25400540) | [`discoveries/arden-1592-stylometry-audit`](discoveries/arden-1592-stylometry-audit) |
 
 ## Four execution lanes, one evidence standard
 
@@ -40,7 +42,7 @@ These execution lanes describe how compute and budget are allocated, not four le
 
 ## What this repository contains
 
-- **`discoveries/`** — VeritasX's own audited, standalone, Zenodo-archived research releases (`dano1-j0120.5+6323`, `knoedler-provenance-nga-met`, `mepo6-victorian-tattoo-networks`).
+- **`discoveries/`** — VeritasX's own audited, standalone, Zenodo-archived research releases (`dano1-j0120.5+6323`, `knoedler-provenance-nga-met`, `mepo6-victorian-tattoo-networks`, `arden-1592-stylometry-audit`).
 - **Inherited upstream kit & history** — Preserved Git history and upstream directories (`kit/`, `known-knowns/`, `known-unknowns/`, `bank/`, `TROPHY_CASE.md`) retained from the original fork; inherited upstream results are **not** a VeritasX trophy count. Local orchestration and private workspace tooling remain on-machine.
 
 ---

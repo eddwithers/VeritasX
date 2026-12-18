@@ -1,0 +1,62 @@
+[
+  {
+    "tcp": "A06184",
+    "author": "Lodge",
+    "title": "Wounds_of_Civil_War",
+    "year": 1594,
+    "role": "control_1590s",
+    "bytes": 238089,
+    "sha256": "46d2cd6f326d14a7db459b512f7fe28b796d4ec2fda04a328a1e3f1f3ee1f56f",
+    "n_speeches": 451,
+    "dialogue_words": 19229,
+    "is_valid_tei": true
+  },
+  {
+    "tcp": "A11262",
+    "author": "Anon_WS",
+    "title": "Locrine",
+    "year": 1595,
+    "role": "control_1590s",
+    "bytes": 226564,
+    "sha256": "de578cfcbcae2ffaf703e9a2a41e7fcc15024e49c9922044fe820ef490413dc8",
+    "n_speeches": 275,
+    "dialogue_words": 15443,
+    "is_valid_tei": true
+  },
+  {
+    "tcp": "A21328",
+    "author": "Wilson_attr",
+    "title": "Fair_Em",
+    "year": 1591,
+    "role": "control_1590s",
+    "bytes": 169576,
+    "sha256": "05bdff186e0bffb882a3736537917f3e7bb0b515abadb00cdc36c30bc72f81b0",
+    "n_speeches": 426,
+    "dialogue_words": 11593,
+    "is_valid_tei": true
+  },
+  {
+    "tcp": "A15517",
+    "author": "Wilson",
+    "title": "Three_Lords_Three_Ladies_London",
+    "year": 1590,
+    "role": "control_1590s",
+    "bytes": 268259,
+    "sha256": "f2021fc93b7cd374d7406d96d43866fea8345229be2253181feb44234d3c8e5e",
+    "n_speeches": 833,
+    "dialogue_words": 20497,
+    "is_valid_tei": true
+  },
+  {
+    "tcp": "A07897",
+    "author": "Munday_Chettle",
+    "title": "Death_of_Robert_Earle_Huntington",
+    "year": 1601,
+    "role": "control_1590s",
+    "bytes": 300859,
+    "sha256": "220eb98e42eb5b603a479230376ce02dbc0c7ec4dd5a2e4c9b24b89c98b1b54c",
+    "n_speeches": 773,
+    "dialogue_words": 21604,
+    "is_valid_tei": true
+  }
+]
