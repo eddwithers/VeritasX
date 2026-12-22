@@ -1,8 +1,10 @@
 # VeritasX
 
-**Independent open-data research across astronomy, art provenance, historical record-linking and mathematics — worked patiently, checked hard, published honestly.**
+**Independent open-data research across astronomy, art provenance, historical record-linking, early-modern stylometry and mathematics — one verification engine built for quiet groundwork, not hype.**
 
-VeritasX is an independent research programme run by **Edd Withers** ([ORCID: 0009-0003-1069-2928](https://orcid.org/0009-0003-1069-2928)) with AI research assistance from Theon. It combines executable experiments, primary-source archival verification, deterministic standalone verifiers and adversarial pre-release audits across four active research domains:
+VeritasX is an independent research programme run by **Edd Withers** ([ORCID: 0009-0003-1069-2928](https://orcid.org/0009-0003-1069-2928)) with AI research assistance from Theon. It forked from a maths open-problem kit ([V3R1T4S](https://github.com/elder-plinius/V3R1T4S)) and turned the same mechanical evidence contract — pre-registration, positive controls, 400+ null/decoy tests, primary-source verification and adversarial pre-release audits — onto archival mysteries, museum records, early printed texts and astronomy on consumer hardware. It is built for people who want to contribute real, checkable groundwork rather than chase glory.
+
+Read **[`METHOD.md`](METHOD.md)** for how one engine transfers across disciplines, or copy **[`templates/cross-domain-release/`](templates/cross-domain-release/)** to start your own reproducible open-data investigation.
 
 - **Astronomy (Gaia DR4):** Deblending compact open-cluster candidates and verifying astrometric/photometric distinctiveness against public catalogues.
 - **Art Provenance:** Deterministic cross-archive linking of historic dealer ledgers (Getty Knoedler & Goupil Stock Books) against open museum catalogues (National Gallery of Art, Metropolitan Museum of Art), backed by direct visual verification of original archival ink scans.
@@ -42,6 +44,8 @@ These execution lanes describe how compute and budget are allocated, not four le
 
 ## What this repository contains
 
+- **`METHOD.md`** — Plain-English and technical guide to the five-stage verification contract across maths, astronomy, art provenance, historical records, early print and geospatial screening.
+- **`templates/cross-domain-release/`** — Zero-dependency starter kit (`PREREG_TEMPLATE.md`, stdlib-only `check_release.py`, self-tests and 5-minute quickstart) for anyone running reproducible open-data investigations.
 - **`discoveries/`** — VeritasX's own audited, standalone, Zenodo-archived research releases (`dano1-j0120.5+6323`, `knoedler-provenance-nga-met`, `mepo6-victorian-tattoo-networks`, `arden-1592-stylometry-audit`).
 - **Inherited upstream kit & history** — Preserved Git history and upstream directories (`kit/`, `known-knowns/`, `known-unknowns/`, `bank/`, `TROPHY_CASE.md`) retained from the original fork; inherited upstream results are **not** a VeritasX trophy count. Local orchestration and private workspace tooling remain on-machine.
 
