@@ -1,0 +1,362 @@
+[
+  {
+    "reference": "1005109",
+    "name": "Skerton Bridge",
+    "lon": -2.796497,
+    "lat": 54.05452,
+    "easting": 347954.9,
+    "northing": 462356.2,
+    "region": "Kent",
+    "is_anchor": true
+  },
+  {
+    "reference": "1012523",
+    "name": "Oval barrow in Shrub's Wood",
+    "lon": 1.001787,
+    "lat": 51.173527,
+    "easting": 609929.7,
+    "northing": 145870.7,
+    "region": "Kent",
+    "is_anchor": true
+  },
+  {
+    "reference": "1013000",
+    "name": "Julliberrie's Grave Long Barrow",
+    "lon": 0.974881,
+    "lat": 51.240488,
+    "easting": 607747.8,
+    "northing": 153238.9,
+    "region": "Kent",
+    "is_anchor": true
+  },
+  {
+    "reference": "1013071",
+    "name": "Long Barrow SE of Jackets Field",
+    "lon": 0.909362,
+    "lat": 51.20952,
+    "easting": 603311.7,
+    "northing": 149612.7,
+    "region": "Kent",
+    "is_anchor": true
+  },
+  {
+    "reference": "1002248",
+    "name": "Long barrow 200yds (180m) W of Winton chalk pit",
+    "lon": 0.141828,
+    "lat": 50.812149,
+    "easting": 550991.0,
+    "northing": 103585.8,
+    "region": "Kent",
+    "is_anchor": false
+  },
+  {
+    "reference": "1009020",
+    "name": "A Springfield style enclosure, a group of associated prehistoric pits and ditches and an oval barrow 1km NNE of Langdon Abbey",
+    "lon": 1.331116,
+    "lat": 51.18297,
+    "easting": 632897.9,
+    "northing": 147912.4,
+    "region": "Kent",
+    "is_anchor": false
+  },
+  {
+    "reference": "1012797",
+    "name": "Long Barrow on Windover Hill",
+    "lon": 0.186806,
+    "lat": 50.808963,
+    "easting": 554169.9,
+    "northing": 103324.3,
+    "region": "Kent",
+    "is_anchor": false
+  },
+  {
+    "reference": "1012917",
+    "name": "The Chestnuts Long Barrow",
+    "lon": 0.36945,
+    "lat": 51.307705,
+    "easting": 565252.4,
+    "northing": 159175.3,
+    "region": "Kent",
+    "is_anchor": false
+  },
+  {
+    "reference": "1012923",
+    "name": "Long Burgh long barrow, Alfriston.",
+    "lon": 0.142253,
+    "lat": 50.810509,
+    "easting": 551026.2,
+    "northing": 103404.3,
+    "region": "Kent",
+    "is_anchor": false
+  },
+  {
+    "reference": "1012939",
+    "name": "Kit's Coty House Long Barrow",
+    "lon": 0.502639,
+    "lat": 51.320044,
+    "easting": 574487.9,
+    "northing": 160855.4,
+    "region": "Kent",
+    "is_anchor": false
+  },
+  {
+    "reference": "1013127",
+    "name": "Money Burgh, oval barrow 200m west of Deans Farm",
+    "lon": 0.021124,
+    "lat": 50.815194,
+    "easting": 542478.7,
+    "northing": 103684.8,
+    "region": "Kent",
+    "is_anchor": false
+  },
+  {
+    "reference": "1013167",
+    "name": "Oval barrow on Cliffe Hill 200m south of Bridgwick Pit",
+    "lon": 0.033419,
+    "lat": 50.880767,
+    "easting": 543144.1,
+    "northing": 110999.7,
+    "region": "Kent",
+    "is_anchor": false
+  },
+  {
+    "reference": "1013207",
+    "name": "Oval barrow and adjacent bowl barrow, 220m west of Firle Beacon",
+    "lon": 0.104917,
+    "lat": 50.833604,
+    "easting": 548322.8,
+    "northing": 105896.6,
+    "region": "Kent",
+    "is_anchor": false
+  },
+  {
+    "reference": "1014385",
+    "name": "Oval barrow above Charleston Bottom 1080m south east of Chamber's Court",
+    "lon": 0.177093,
+    "lat": 50.785074,
+    "easting": 553563.9,
+    "northing": 100648.0,
+    "region": "Kent",
+    "is_anchor": false
+  },
+  {
+    "reference": "1014386",
+    "name": "Oval barrow 200m north east of Exceat Park Centre",
+    "lon": 0.155257,
+    "lat": 50.776538,
+    "easting": 552052.4,
+    "northing": 99653.8,
+    "region": "Kent",
+    "is_anchor": false
+  },
+  {
+    "reference": "1014387",
+    "name": "Hunters' Burgh long barrow",
+    "lon": 0.198396,
+    "lat": 50.811789,
+    "easting": 554977.1,
+    "northing": 103662.8,
+    "region": "Kent",
+    "is_anchor": false
+  },
+  {
+    "reference": "1015978",
+    "name": "Addington Long Barrow",
+    "lon": 0.370265,
+    "lat": 51.306944,
+    "easting": 565311.9,
+    "northing": 159092.5,
+    "region": "Kent",
+    "is_anchor": false
+  },
+  {
+    "reference": "1012625",
+    "name": "Oval barrow 775m south of Plumpton Place on Plumpton Plain",
+    "lon": -0.068136,
+    "lat": 50.897445,
+    "easting": 535951.9,
+    "northing": 112662.3,
+    "region": "Sussex",
+    "is_anchor": false
+  },
+  {
+    "reference": "1013067",
+    "name": "Long Barrow on Beacon Hill",
+    "lon": -0.065578,
+    "lat": 50.808404,
+    "easting": 536391.0,
+    "northing": 102766.4,
+    "region": "Sussex",
+    "is_anchor": false
+  },
+  {
+    "reference": "1015229",
+    "name": "Long barrow on Beacon Hill, 160m north west of the windmill",
+    "lon": -0.064562,
+    "lat": 50.806712,
+    "easting": 536467.5,
+    "northing": 102580.2,
+    "region": "Sussex",
+    "is_anchor": false
+  },
+  {
+    "reference": "1002423",
+    "name": "Long barrow 400yds (360m) NW of Hill Barn",
+    "lon": -2.44215,
+    "lat": 50.665294,
+    "easting": 368847.3,
+    "northing": 85162.7,
+    "region": "Wessex/Hants",
+    "is_anchor": false
+  },
+  {
+    "reference": "1002473",
+    "name": "Long barrow 335m WNW of Starveall Farm",
+    "lon": -2.298781,
+    "lat": 51.58976,
+    "easting": 379397.6,
+    "northing": 187921.0,
+    "region": "Wessex/Hants",
+    "is_anchor": false
+  },
+  {
+    "reference": "1002707",
+    "name": "Two long barrows on Gussage Hill",
+    "lon": -2.00972,
+    "lat": 50.922553,
+    "easting": 399413.2,
+    "northing": 113677.3,
+    "region": "Wessex/Hants",
+    "is_anchor": false
+  },
+  {
+    "reference": "1002708",
+    "name": "Long barrows SE of Thickthorn Farm",
+    "lon": -2.04207,
+    "lat": 50.910119,
+    "easting": 397138.6,
+    "northing": 112295.4,
+    "region": "Wessex/Hants",
+    "is_anchor": false
+  },
+  {
+    "reference": "1002722",
+    "name": "Long barrows and group of round barrows on Bokerly Down",
+    "lon": -1.942699,
+    "lat": 50.970257,
+    "easting": 404119.9,
+    "northing": 118983.8,
+    "region": "Wessex/Hants",
+    "is_anchor": false
+  },
+  {
+    "reference": "1003004",
+    "name": "Long barrow 600yds (550m) SE of Vanity",
+    "lon": -1.827251,
+    "lat": 50.997297,
+    "easting": 412219.2,
+    "northing": 122003.5,
+    "region": "Wessex/Hants",
+    "is_anchor": false
+  },
+  {
+    "reference": "1003206",
+    "name": "Long barrow 3/4 mile (1200m) SW of St Rumbold's Church",
+    "lon": -1.964741,
+    "lat": 50.951875,
+    "easting": 402573.1,
+    "northing": 116938.7,
+    "region": "Wessex/Hants",
+    "is_anchor": false
+  },
+  {
+    "reference": "1003304",
+    "name": "Culliford Tree long barrow and group of round barrows",
+    "lon": -2.422959,
+    "lat": 50.667405,
+    "easting": 370204.9,
+    "northing": 85389.5,
+    "region": "Wessex/Hants",
+    "is_anchor": false
+  },
+  {
+    "reference": "1004752",
+    "name": "Vernditch Chase long barrow",
+    "lon": -1.952787,
+    "lat": 50.989607,
+    "easting": 403410.2,
+    "northing": 121135.2,
+    "region": "Wessex/Hants",
+    "is_anchor": false
+  },
+  {
+    "reference": "1012494",
+    "name": "Long barrow 300m north-east of Albany Place",
+    "lon": -2.046097,
+    "lat": 51.151854,
+    "easting": 396872.4,
+    "northing": 139178.4,
+    "region": "Wessex/Hants",
+    "is_anchor": false
+  },
+  {
+    "reference": "1012509",
+    "name": "Long barrow 500m west of Croft Farm",
+    "lon": -1.620812,
+    "lat": 51.143735,
+    "easting": 426622.4,
+    "northing": 138342.7,
+    "region": "Wessex/Hants",
+    "is_anchor": false
+  },
+  {
+    "reference": "1012511",
+    "name": "Long barrow 50m north-east of Down Farm",
+    "lon": -1.53883,
+    "lat": 51.146842,
+    "easting": 432355.2,
+    "northing": 138720.9,
+    "region": "Wessex/Hants",
+    "is_anchor": false
+  },
+  {
+    "reference": "1012512",
+    "name": "Long Barrow 800m north-west of Paradise",
+    "lon": -1.888666,
+    "lat": 50.996332,
+    "easting": 407909.5,
+    "northing": 121887.8,
+    "region": "Wessex/Hants",
+    "is_anchor": false
+  },
+  {
+    "reference": "1012513",
+    "name": "Long barrow 125m north-west of Waters Down Farm",
+    "lon": -1.522723,
+    "lat": 51.141375,
+    "easting": 433485.8,
+    "northing": 138120.1,
+    "region": "Wessex/Hants",
+    "is_anchor": false
+  },
+  {
+    "reference": "1012515",
+    "name": "Long barrow 400m south-east of Moody's Down Farm",
+    "lon": -1.381526,
+    "lat": 51.145698,
+    "easting": 443359.6,
+    "northing": 138674.4,
+    "region": "Wessex/Hants",
+    "is_anchor": false
+  },
+  {
+    "reference": "1012516",
+    "name": "Long barrow north of Lamborough Lane",
+    "lon": -1.155771,
+    "lat": 51.051844,
+    "easting": 459270.9,
+    "northing": 128394.2,
+    "region": "Wessex/Hants",
+    "is_anchor": false
+  }
+]

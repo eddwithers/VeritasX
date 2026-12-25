@@ -1,0 +1,857 @@
+{
+  "study": "VeritasX Rank 3 \u2014 North Downs Ancient Woodland & Chalk-Pit Survival Filter",
+  "verdict": "GO / STRONG_ANCIENT_WOODLAND_SURVIVAL_FILTER",
+  "corridor_definition_osgb": {
+    "easting_range": [
+      560000.0,
+      638000.0
+    ],
+    "northing_range": [
+      135000.0,
+      169000.0
+    ],
+    "elevation_band_m_od": [
+      40.0,
+      210.0
+    ],
+    "estimated_land_km2": 2567.8,
+    "awi_polygon_count": 3598,
+    "awi_shoelace_area_km2": 228.01,
+    "elevation_band_total_km2": 1557.5,
+    "elevation_band_awi_km2": 207.28,
+    "elevation_band_awi_share": 0.1331
+  },
+  "survival_filter_statistics": {
+    "n_scheduled_barrows_in_corridor": 58,
+    "inside_awi_exact_count": 24,
+    "inside_awi_or_35m_wood_edge_count": 26,
+    "outside_awi_count": 34,
+    "density_inside_awi_per_10km2": 1.158,
+    "density_outside_awi_per_10km2": 0.252,
+    "density_rate_ratio_in_vs_out": 4.6,
+    "mc_expected_inside_awi_mean": 7.66,
+    "mc_null_p95_inside_awi": 12.0,
+    "mc_one_sided_p_value": 0.001,
+    "implied_corridor_barrows_at_awi_survival_rate": 180.3,
+    "implied_ploughed_or_unscheduled_deficit": 122.3
+  },
+  "positive_controls_stour_and_medway": [
+    {
+      "reference": "1012523",
+      "name": "Oval barrow in Shrub's Wood",
+      "type": "long_or_oval",
+      "lon": 1.001787,
+      "lat": 51.173527,
+      "easting": 609929.7,
+      "northing": 145870.7,
+      "elevation_m": 173.01,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1013000",
+      "name": "Julliberrie's Grave Long Barrow",
+      "type": "long_or_oval",
+      "lon": 0.974881,
+      "lat": 51.240488,
+      "easting": 607747.8,
+      "northing": 153238.9,
+      "elevation_m": 37.83,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1013071",
+      "name": "Long Barrow SE of Jackets Field",
+      "type": "long_or_oval",
+      "lon": 0.909362,
+      "lat": 51.20952,
+      "easting": 603311.7,
+      "northing": 149612.7,
+      "elevation_m": 172.85,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    }
+  ],
+  "lidar_1m_chalk_pit_comparison": {
+    "tile_a_julliberries_stour": {
+      "tile_label": "Chilham_Julliberries_Grave_TR0753",
+      "center_osgb": [
+        607740,
+        153240
+      ],
+      "bbox_osgb": [
+        606740,
+        152240,
+        608740,
+        154240
+      ],
+      "valid_land_km2": 4.0,
+      "closed_pit_count": 43,
+      "pits_per_km2": 10.75,
+      "median_pit_depth_m": 2.09,
+      "max_pit_depth_m": 8.15,
+      "deep_quarries_gt_2m": 23
+    },
+    "tile_b_arable_north_downs": {
+      "tile_label": "North_Downs_Arable_Chalk_Plateau_TQ9555",
+      "center_osgb": [
+        595500,
+        155500
+      ],
+      "bbox_osgb": [
+        594500,
+        154500,
+        596500,
+        156500
+      ],
+      "valid_land_km2": 4.0,
+      "closed_pit_count": 12,
+      "pits_per_km2": 3.0,
+      "median_pit_depth_m": 2.94,
+      "max_pit_depth_m": 6.81,
+      "deep_quarries_gt_2m": 9
+    }
+  },
+  "all_corridor_barrows": [
+    {
+      "reference": "1005167",
+      "name": "Roman barrow, 438m south-west of Middle Park",
+      "type": "round_barrow",
+      "lon": 1.050463,
+      "lat": 51.140521,
+      "easting": 613483.9,
+      "northing": 142341.4,
+      "elevation_m": 181.61,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1012523",
+      "name": "Oval barrow in Shrub's Wood",
+      "type": "long_or_oval",
+      "lon": 1.001787,
+      "lat": 51.173527,
+      "easting": 609929.7,
+      "northing": 145870.7,
+      "elevation_m": 173.01,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1007459",
+      "name": "Bell barrow in Shoulder of Mutton Wood",
+      "type": "round_barrow",
+      "lon": 0.479312,
+      "lat": 51.360069,
+      "easting": 572712.2,
+      "northing": 165250.6,
+      "elevation_m": 87.21,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1009008",
+      "name": "Bowl barrow 200m south west of Little Watersend",
+      "type": "round_barrow",
+      "lon": 1.250577,
+      "lat": 51.157004,
+      "easting": 627398.3,
+      "northing": 144773.6,
+      "elevation_m": 82.93,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1009009",
+      "name": "Bowl barrow on Arpinge Range",
+      "type": "round_barrow",
+      "lon": 1.115957,
+      "lat": 51.104397,
+      "easting": 618234.6,
+      "northing": 138517.4,
+      "elevation_m": 144.26,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1009010",
+      "name": "Bowl barrow situated in the northern part of Iffin Wood, 120m east of New House Lane",
+      "type": "round_barrow",
+      "lon": 1.055388,
+      "lat": 51.245951,
+      "easting": 613340.9,
+      "northing": 154077.0,
+      "elevation_m": 102.4,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1009011",
+      "name": "Bowl barrow situated in the southern part of Iffin Wood, 100m east of New House Lane",
+      "type": "round_barrow",
+      "lon": 1.055112,
+      "lat": 51.241951,
+      "easting": 613340.1,
+      "northing": 153631.5,
+      "elevation_m": 109.54,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1009016",
+      "name": "Bowl barrow in King's Wood, Wye",
+      "type": "round_barrow",
+      "lon": 0.919846,
+      "lat": 51.218165,
+      "easting": 604005.6,
+      "northing": 150602.9,
+      "elevation_m": 145.23,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1009017",
+      "name": "A pair of bowl barrows in Clowes Wood",
+      "type": "round_barrow",
+      "lon": 1.052697,
+      "lat": 51.333386,
+      "easting": 612748.6,
+      "northing": 163790.1,
+      "elevation_m": 54.86,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1009019",
+      "name": "Bowl barrow 530m north of Langdon Abbey",
+      "type": "round_barrow",
+      "lon": 1.327894,
+      "lat": 51.179293,
+      "easting": 632691.3,
+      "northing": 147493.4,
+      "elevation_m": 77.48,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1009020",
+      "name": "A Springfield style enclosure, a group of associated prehistoric pits and ditches and an oval barrow 1km NNE of Langdon Abbey",
+      "type": "long_or_oval",
+      "lon": 1.331116,
+      "lat": 51.18297,
+      "easting": 632897.9,
+      "northing": 147912.4,
+      "elevation_m": 70.82,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1011765",
+      "name": "Bowl barrow 150m north east of Red House Farm",
+      "type": "round_barrow",
+      "lon": 1.161168,
+      "lat": 51.137441,
+      "easting": 621241.1,
+      "northing": 142326.0,
+      "elevation_m": 147.02,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1011766",
+      "name": "Bowl barrow at Minnis Beeches",
+      "type": "round_barrow",
+      "lon": 1.162479,
+      "lat": 51.138465,
+      "easting": 621327.9,
+      "northing": 142443.8,
+      "elevation_m": 147.36,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1011769",
+      "name": "Bowl barrow south east of Rectory Lane",
+      "type": "round_barrow",
+      "lon": 1.166061,
+      "lat": 51.212223,
+      "easting": 621225.1,
+      "northing": 150654.6,
+      "elevation_m": 91.05,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1011771",
+      "name": "Bowl barrow and pillbox on Cherry Garden Hill",
+      "type": "round_barrow",
+      "lon": 1.152718,
+      "lat": 51.098896,
+      "easting": 620833.8,
+      "northing": 138015.5,
+      "elevation_m": 128.92,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1012115",
+      "name": "Bowl barrow 50m north of Bowick Lodge east of Boyke Wood",
+      "type": "round_barrow",
+      "lon": 1.085962,
+      "lat": 51.144547,
+      "easting": 615947.9,
+      "northing": 142892.6,
+      "elevation_m": 159.88,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1012142",
+      "name": "Bowl Barrow 350M E.S.E. of Capel farm in Mounts Wood",
+      "type": "round_barrow",
+      "lon": 1.026962,
+      "lat": 51.221391,
+      "easting": 611469.9,
+      "northing": 151264.3,
+      "elevation_m": 119.57,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1012143",
+      "name": "Bowl barrow 400m north-east of Buckholt Farm in Mounts Wood",
+      "type": "round_barrow",
+      "lon": 1.014235,
+      "lat": 51.214279,
+      "easting": 610613.8,
+      "northing": 150437.1,
+      "elevation_m": 137.2,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1012206",
+      "name": "Bowl barrow 200m from Stone Street, one of six in West Wood",
+      "type": "round_barrow",
+      "lon": 1.053343,
+      "lat": 51.146729,
+      "easting": 613656.7,
+      "northing": 143039.9,
+      "elevation_m": 177.45,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1012210",
+      "name": "Bowl barrow, the northernmost of six in West Wood",
+      "type": "round_barrow",
+      "lon": 1.053394,
+      "lat": 51.150079,
+      "easting": 613644.8,
+      "northing": 143412.5,
+      "elevation_m": 175.74,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1012216",
+      "name": "Aldington Knoll Roman barrow and later beacon",
+      "type": "round_barrow",
+      "lon": 0.955146,
+      "lat": 51.079268,
+      "easting": 607091.1,
+      "northing": 135259.1,
+      "elevation_m": null,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1012218",
+      "name": "Bowl barrow 500m west of Mariners, one of six in West Wood",
+      "type": "round_barrow",
+      "lon": 1.05616,
+      "lat": 51.143576,
+      "easting": 613868.2,
+      "northing": 142697.5,
+      "elevation_m": 173.58,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1012219",
+      "name": "Three Bowl Barrows in Elhampark Wood",
+      "type": "round_barrow",
+      "lon": 1.089933,
+      "lat": 51.168629,
+      "easting": 616113.0,
+      "northing": 145581.6,
+      "elevation_m": 147.61,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1012220",
+      "name": "Bowl barrow, the southernmost of six in West Wood",
+      "type": "round_barrow",
+      "lon": 1.056054,
+      "lat": 51.143356,
+      "easting": 613861.8,
+      "northing": 142672.8,
+      "elevation_m": 174.76,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1012221",
+      "name": "Bowl barrow, the north-easternmost of six in West Wood",
+      "type": "round_barrow",
+      "lon": 1.058419,
+      "lat": 51.148836,
+      "easting": 614001.9,
+      "northing": 143288.9,
+      "elevation_m": 170.19,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1012222",
+      "name": "Saucer Barrow in Warren Wood",
+      "type": "round_barrow",
+      "lon": 0.967911,
+      "lat": 51.198255,
+      "easting": 607451.1,
+      "northing": 148523.8,
+      "elevation_m": 132.12,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1012223",
+      "name": "Two bowl barrows on Free Down, 550m south of Hill Farm",
+      "type": "round_barrow",
+      "lon": 1.381648,
+      "lat": 51.173893,
+      "easting": 636475.0,
+      "northing": 147064.6,
+      "elevation_m": 70.56,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1012225",
+      "name": "Bowl barrow 350m south west of Upper Digges Farm",
+      "type": "round_barrow",
+      "lon": 1.167239,
+      "lat": 51.213463,
+      "easting": 621301.4,
+      "northing": 150796.0,
+      "elevation_m": 99.23,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1012259",
+      "name": "Bowl barrow on Swinyard's Hill",
+      "type": "round_barrow",
+      "lon": 1.040729,
+      "lat": 51.142563,
+      "easting": 612793.7,
+      "northing": 142540.2,
+      "elevation_m": 171.64,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1012265",
+      "name": "Bowl barrow south of Mount Mead",
+      "type": "round_barrow",
+      "lon": 0.349255,
+      "lat": 51.309581,
+      "easting": 563838.2,
+      "northing": 159338.6,
+      "elevation_m": 84.04,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1012266",
+      "name": "Bowl barrow 350m south-east of Egerton Church",
+      "type": "round_barrow",
+      "lon": 0.733668,
+      "lat": 51.193405,
+      "easting": 591108.4,
+      "northing": 147349.6,
+      "elevation_m": 94.93,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1012267",
+      "name": "Bowl barrow 450m north-east of Shingleton Farm",
+      "type": "round_barrow",
+      "lon": 1.280729,
+      "lat": 51.22887,
+      "easting": 629149.3,
+      "northing": 152856.7,
+      "elevation_m": 52.98,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1012269",
+      "name": "Bowl Barrow 225m S of Tolsford Hill telecommunications mast",
+      "type": "round_barrow",
+      "lon": 1.083648,
+      "lat": 51.10631,
+      "easting": 615964.3,
+      "northing": 138634.8,
+      "elevation_m": 180.58,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1012271",
+      "name": "Two bowl barrows 700m east of Tolsford Plantation on Tolsford Hill",
+      "type": "round_barrow",
+      "lon": 1.082645,
+      "lat": 51.103697,
+      "easting": 615906.3,
+      "northing": 138341.3,
+      "elevation_m": 179.09,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1012275",
+      "name": "Bowl barrow 250m west of Brockman's Bushes plantation on Tolsford Hill",
+      "type": "round_barrow",
+      "lon": 1.084502,
+      "lat": 51.103422,
+      "easting": 616037.6,
+      "northing": 138316.2,
+      "elevation_m": 177.37,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1012278",
+      "name": "Two bowl barrows 400m north of Milgate Farm in Reinden Wood",
+      "type": "round_barrow",
+      "lon": 1.161383,
+      "lat": 51.125488,
+      "easting": 621313.3,
+      "northing": 140997.8,
+      "elevation_m": 152.41,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1012334",
+      "name": "Bowl barrow 300m south-east of The Firs, Broad Downs",
+      "type": "round_barrow",
+      "lon": 0.974004,
+      "lat": 51.168273,
+      "easting": 608011.6,
+      "northing": 145207.7,
+      "elevation_m": 178.48,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1012335",
+      "name": "Bowl barrow, the southernmost of six in Eggringe Wood",
+      "type": "round_barrow",
+      "lon": 1.000294,
+      "lat": 51.208851,
+      "easting": 609665.0,
+      "northing": 149793.7,
+      "elevation_m": 142.89,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1012336",
+      "name": "Bowl barrow off Pennypot Lane, one of six in Eggringe Wood",
+      "type": "round_barrow",
+      "lon": 1.000752,
+      "lat": 51.213865,
+      "easting": 609674.2,
+      "northing": 150352.5,
+      "elevation_m": 141.52,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1012337",
+      "name": "Bowl barrow, the westernmost of six in Eggringe Wood",
+      "type": "round_barrow",
+      "lon": 1.000368,
+      "lat": 51.214445,
+      "easting": 609644.8,
+      "northing": 150415.9,
+      "elevation_m": 141.26,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1012339",
+      "name": "Bowl barrow, the easternmost of six in Eggringe Wood",
+      "type": "round_barrow",
+      "lon": 1.007436,
+      "lat": 51.217886,
+      "easting": 610122.6,
+      "northing": 150818.6,
+      "elevation_m": 133.52,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1012350",
+      "name": "Bowl barrow 450m south-east of Thruxted Mill, one of six in Eggringe Wood",
+      "type": "round_barrow",
+      "lon": 1.002763,
+      "lat": 51.216862,
+      "easting": 609801.0,
+      "northing": 150691.4,
+      "elevation_m": 138.78,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1012351",
+      "name": "Bowl barrow, the northernmost of six in Eggringe Wood",
+      "type": "round_barrow",
+      "lon": 1.005379,
+      "lat": 51.218826,
+      "easting": 609974.7,
+      "northing": 150917.3,
+      "elevation_m": 131.65,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1012917",
+      "name": "The Chestnuts Long Barrow",
+      "type": "long_or_oval",
+      "lon": 0.36945,
+      "lat": 51.307705,
+      "easting": 565252.4,
+      "northing": 159175.3,
+      "elevation_m": 59.37,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1012939",
+      "name": "Kit's Coty House Long Barrow",
+      "type": "long_or_oval",
+      "lon": 0.502639,
+      "lat": 51.320044,
+      "easting": 574487.9,
+      "northing": 160855.4,
+      "elevation_m": 97.97,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1012967",
+      "name": "Barrow field on Breach Down, Derringstone",
+      "type": "round_barrow",
+      "lon": 1.15717,
+      "lat": 51.197387,
+      "easting": 620675.1,
+      "northing": 148978.5,
+      "elevation_m": 85.69,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1013000",
+      "name": "Julliberrie's Grave Long Barrow",
+      "type": "long_or_oval",
+      "lon": 0.974881,
+      "lat": 51.240488,
+      "easting": 607747.8,
+      "northing": 153238.9,
+      "elevation_m": 37.83,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1013071",
+      "name": "Long Barrow SE of Jackets Field",
+      "type": "long_or_oval",
+      "lon": 0.909362,
+      "lat": 51.20952,
+      "easting": 603311.7,
+      "northing": 149612.7,
+      "elevation_m": 172.85,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1013144",
+      "name": "Bowl barrow 90m north of Stowting Court",
+      "type": "round_barrow",
+      "lon": 1.027591,
+      "lat": 51.134671,
+      "easting": 611911.1,
+      "northing": 141624.8,
+      "elevation_m": 100.61,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1013377",
+      "name": "Anglo-Saxon barrow field and prehistoric linear earthwork on Barham Downs",
+      "type": "round_barrow",
+      "lon": 1.15398,
+      "lat": 51.223658,
+      "easting": 620326.9,
+      "northing": 151889.6,
+      "elevation_m": 85.0,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1014864",
+      "name": "Medieval ringwork with bailey and approach causeway, incorporating a bowl barrow on Castle Hill",
+      "type": "round_barrow",
+      "lon": 1.160983,
+      "lat": 51.098334,
+      "easting": 621415.0,
+      "northing": 137977.8,
+      "elevation_m": 132.76,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1015978",
+      "name": "Addington Long Barrow",
+      "type": "long_or_oval",
+      "lon": 0.370265,
+      "lat": 51.306944,
+      "easting": 565311.9,
+      "northing": 159092.5,
+      "elevation_m": 59.41,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1017618",
+      "name": "Bowl barrow, the westernmost of six in West Wood",
+      "type": "round_barrow",
+      "lon": 1.051592,
+      "lat": 51.146812,
+      "easting": 613533.8,
+      "northing": 143044.0,
+      "elevation_m": 177.55,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1019994",
+      "name": "Bowl barrow and part of a later boundary bank, in the northern part of West Wood, 600m west of Mockbeggar Farm",
+      "type": "round_barrow",
+      "lon": 1.060287,
+      "lat": 51.152699,
+      "easting": 614114.6,
+      "northing": 143723.8,
+      "elevation_m": 161.5,
+      "inside_awi_exact": true,
+      "inside_awi_or_35m_edge": true
+    },
+    {
+      "reference": "1427315",
+      "name": "Rubury Butts bowl barrows",
+      "type": "round_barrow",
+      "lon": 1.215462,
+      "lat": 51.201671,
+      "easting": 624726.0,
+      "northing": 149631.4,
+      "elevation_m": 100.35,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1475132",
+      "name": "Barrow cemetery to the south-west of Barrowhill",
+      "type": "round_barrow",
+      "lon": 1.001863,
+      "lat": 51.093118,
+      "easting": 610300.0,
+      "northing": 136931.3,
+      "elevation_m": 81.5,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1475133",
+      "name": "Bell barrow approximately 750m to the south-west of Westenhanger Castle, also known as barrow 44",
+      "type": "round_barrow",
+      "lon": 1.018424,
+      "lat": 51.094482,
+      "easting": 611453.2,
+      "northing": 137130.4,
+      "elevation_m": 72.35,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    },
+    {
+      "reference": "1475688",
+      "name": "Round barrow approximately 400m north-east of Upper Otterpool Farmhouse, also known as barrow 136",
+      "type": "round_barrow",
+      "lon": 1.020651,
+      "lat": 51.087875,
+      "easting": 611639.3,
+      "northing": 136402.3,
+      "elevation_m": 81.01,
+      "inside_awi_exact": false,
+      "inside_awi_or_35m_edge": false
+    }
+  ],
+  "network_budget_megabytes": 47.75,
+  "runtime_seconds": 556.62,
+  "http_diagnostics": [
+    {
+      "step": "awi_page_0",
+      "status": 200,
+      "bytes": 4460513
+    },
+    {
+      "step": "awi_page_1",
+      "status": 200,
+      "bytes": 3354204
+    },
+    {
+      "step": "awi_page_2",
+      "status": 200,
+      "bytes": 5638694
+    },
+    {
+      "step": "awi_page_3",
+      "status": 200,
+      "bytes": 2790483
+    },
+    {
+      "step": "elevation_stratified_grid",
+      "n_valid_land_points": 126,
+      "bytes": 184669
+    },
+    {
+      "step": "1m_sink_Chilham_Julliberries_Grave_TR0753",
+      "status": 200,
+      "bytes": 16777763
+    },
+    {
+      "step": "1m_sink_North_Downs_Arable_Chalk_Plateau_TQ9555",
+      "status": 200,
+      "bytes": 16777763
+    }
+  ],
+  "what_this_cannot_prove": [
+    "High scheduled barrow density inside Ancient Woodland reflects both physical earthwork protection from ploughing AND Historic England scheduling bias toward visible mounds over ploughed-out cropmarks.",
+    "Closed depressions on 1 m LiDAR include post-medieval chalk marl pits, quarry hollows, and occasional bomb craters or solution dolines without excavation dating."
+  ]
+}

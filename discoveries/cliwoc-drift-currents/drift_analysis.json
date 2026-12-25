@@ -1,0 +1,518 @@
+{
+  "counts": {
+    "total": 287116,
+    "lon_pair_raw": 23843,
+    "lat_pair_raw": 54845,
+    "both_pair_raw": 20670,
+    "anchored_excluded": 9081
+  },
+  "by_nat_both": {
+    "NL": 19943,
+    "FR": 458,
+    "ES": 253,
+    "UK": 16
+  },
+  "by_era_both": {
+    "1775-1790": 266,
+    "1791-1820": 2762,
+    "<1775": 130,
+    ">1820": 17512
+  },
+  "by_lonind_both": {
+    "2": 19705,
+    "4": 821,
+    "3": 141,
+    "1": 2,
+    "5": 1
+  },
+  "by_latind_both": {
+    "2": 20467,
+    "4": 131,
+    "3": 66,
+    "1": 4,
+    "6": 1,
+    "5": 1
+  },
+  "h2_autocorr_by_nat": {
+    "NL": {
+      "n_consec_days": 15193,
+      "lag1_autocorr_res_lon": 0.9423,
+      "median_abs_raw_nm": 47.93,
+      "median_abs_step_nm": 9.01,
+      "interpretation": "cumulative_DR_likely"
+    },
+    "ES": {
+      "n_consec_days": 157,
+      "lag1_autocorr_res_lon": 0.9407,
+      "median_abs_raw_nm": 76.35,
+      "median_abs_step_nm": 7.51,
+      "interpretation": "cumulative_DR_likely"
+    },
+    "FR": {
+      "n_consec_days": 335,
+      "lag1_autocorr_res_lon": 0.9426,
+      "median_abs_raw_nm": 11.74,
+      "median_abs_step_nm": 8.44,
+      "interpretation": "cumulative_DR_likely"
+    }
+  },
+  "h2_autocorr_by_lonind": {
+    "2": {
+      "n": 15763,
+      "lag1_autocorr": 0.9445,
+      "median_abs_raw_nm": 50.49,
+      "median_abs_step_nm": 9.07
+    },
+    "4": {
+      "n": 620,
+      "lag1_autocorr": 0.9485,
+      "median_abs_raw_nm": 82.75,
+      "median_abs_step_nm": 9.31
+    }
+  },
+  "current_dir_ground_truth": {},
+  "clean_raw_n": 16543,
+  "rejected_jump_gt_2p5deg": 4126,
+  "clean_delta_n": 16308,
+  "global_bias": {
+    "mean_u_nm": -17.846,
+    "mean_v_nm": 0.659,
+    "med_u_nm": -12.892,
+    "med_v_nm": 0.0
+  },
+  "spatial_null_500": {
+    "n_cells_min25": 213,
+    "n_obs_in_cells": 12773,
+    "obs_mean_cell_vector_mag_nm": 25.39,
+    "obs_centered_spatial_mag_nm": 22.661,
+    "null_500_mean_nm": 7.27,
+    "null_500_sd_nm": 0.343,
+    "null_500_max_nm": 8.325,
+    "z_score_spatial_coherence": 44.93,
+    "exceed_count": 0
+  },
+  "decl_check": {
+    "n": 16505,
+    "corr_u_vs_decl": -0.0608
+  },
+  "regions_raw_all": {
+    "Agulhas Current": {
+      "n": 760,
+      "mean_E_nm_day": -14.75,
+      "se_E": 2.5,
+      "med_E": -9.19,
+      "mean_N_nm_day": -0.24,
+      "se_N": 0.71,
+      "med_N": 1.0,
+      "mean_spd_knots": 0.615,
+      "bearing_deg": 269.1,
+      "z_E": -5.9,
+      "z_N": -0.33,
+      "expected_sign_match": true
+    },
+    "North Equatorial (Atl)": {
+      "n": 2107,
+      "mean_E_nm_day": -33.0,
+      "se_E": 1.19,
+      "med_E": -26.95,
+      "mean_N_nm_day": 1.78,
+      "se_N": 0.33,
+      "med_N": 1.0,
+      "mean_spd_knots": 1.377,
+      "bearing_deg": 273.1,
+      "z_E": -27.68,
+      "z_N": 5.4,
+      "expected_sign_match": true
+    },
+    "South Equatorial (Atl)": {
+      "n": 1137,
+      "mean_E_nm_day": -33.85,
+      "se_E": 1.76,
+      "med_E": -30.65,
+      "mean_N_nm_day": -3.78,
+      "se_N": 0.34,
+      "med_N": -4.0,
+      "mean_spd_knots": 1.419,
+      "bearing_deg": 263.6,
+      "z_E": -19.23,
+      "z_N": -11.09,
+      "expected_sign_match": true
+    },
+    "South Equatorial (Ind)": {
+      "n": 705,
+      "mean_E_nm_day": -21.5,
+      "se_E": 2.59,
+      "med_E": -23.63,
+      "mean_N_nm_day": 0.98,
+      "se_N": 0.47,
+      "med_N": 1.0,
+      "mean_spd_knots": 0.897,
+      "bearing_deg": 272.6,
+      "z_E": -8.31,
+      "z_N": 2.08,
+      "expected_sign_match": true
+    },
+    "Gulf Stream / N Atl Drift": {
+      "n": 411,
+      "mean_E_nm_day": -18.08,
+      "se_E": 3.2,
+      "med_E": -11.76,
+      "mean_N_nm_day": 8.29,
+      "se_N": 0.82,
+      "med_N": 7.7,
+      "mean_spd_knots": 0.829,
+      "bearing_deg": 294.6,
+      "z_E": -5.64,
+      "z_N": 10.15,
+      "expected_sign_match": false
+    },
+    "Roaring Forties / S Indian": {
+      "n": 536,
+      "mean_E_nm_day": 16.77,
+      "se_E": 2.98,
+      "med_E": 13.31,
+      "mean_N_nm_day": -2.99,
+      "se_N": 0.75,
+      "med_N": -2.44,
+      "mean_spd_knots": 0.71,
+      "bearing_deg": 100.1,
+      "z_E": 5.62,
+      "z_N": -3.97,
+      "expected_sign_match": true
+    },
+    "Canary Current (E N-Atl)": {
+      "n": 753,
+      "mean_E_nm_day": -3.92,
+      "se_E": 1.52,
+      "med_E": -3.4,
+      "mean_N_nm_day": -4.41,
+      "se_N": 0.45,
+      "med_N": -4.0,
+      "mean_spd_knots": 0.246,
+      "bearing_deg": 221.6,
+      "z_E": -2.58,
+      "z_N": -9.71,
+      "expected_sign_match": true
+    },
+    "Benguela Current (E S-Atl)": {
+      "n": 366,
+      "mean_E_nm_day": -37.06,
+      "se_E": 2.41,
+      "med_E": -27.56,
+      "mean_N_nm_day": 2.55,
+      "se_N": 0.66,
+      "med_N": 2.0,
+      "mean_spd_knots": 1.548,
+      "bearing_deg": 273.9,
+      "z_E": -15.4,
+      "z_N": 3.89,
+      "expected_sign_match": true
+    }
+  },
+  "regions_raw_uk": {
+    "Agulhas Current": {
+      "n": 2,
+      "insufficient": true
+    },
+    "North Equatorial (Atl)": {
+      "n": 0,
+      "insufficient": true
+    },
+    "South Equatorial (Atl)": {
+      "n": 0,
+      "insufficient": true
+    },
+    "South Equatorial (Ind)": {
+      "n": 0,
+      "insufficient": true
+    },
+    "Gulf Stream / N Atl Drift": {
+      "n": 0,
+      "insufficient": true
+    },
+    "Roaring Forties / S Indian": {
+      "n": 0,
+      "insufficient": true
+    },
+    "Canary Current (E N-Atl)": {
+      "n": 0,
+      "insufficient": true
+    },
+    "Benguela Current (E S-Atl)": {
+      "n": 0,
+      "insufficient": true
+    }
+  },
+  "regions_raw_nl": {
+    "Agulhas Current": {
+      "n": 749,
+      "mean_E_nm_day": -15.11,
+      "se_E": 2.52,
+      "med_E": -9.72,
+      "mean_N_nm_day": -0.48,
+      "se_N": 0.7,
+      "med_N": 1.0,
+      "mean_spd_knots": 0.63,
+      "bearing_deg": 268.2,
+      "z_E": -5.99,
+      "z_N": -0.69,
+      "expected_sign_match": true
+    },
+    "North Equatorial (Atl)": {
+      "n": 2087,
+      "mean_E_nm_day": -32.93,
+      "se_E": 1.2,
+      "med_E": -26.77,
+      "mean_N_nm_day": 1.91,
+      "se_N": 0.33,
+      "med_N": 1.0,
+      "mean_spd_knots": 1.374,
+      "bearing_deg": 273.3,
+      "z_E": -27.43,
+      "z_N": 5.82,
+      "expected_sign_match": true
+    },
+    "South Equatorial (Atl)": {
+      "n": 1116,
+      "mean_E_nm_day": -32.96,
+      "se_E": 1.77,
+      "med_E": -29.01,
+      "mean_N_nm_day": -3.85,
+      "se_N": 0.35,
+      "med_N": -4.0,
+      "mean_spd_knots": 1.383,
+      "bearing_deg": 263.3,
+      "z_E": -18.63,
+      "z_N": -11.15,
+      "expected_sign_match": true
+    },
+    "South Equatorial (Ind)": {
+      "n": 705,
+      "mean_E_nm_day": -21.5,
+      "se_E": 2.59,
+      "med_E": -23.63,
+      "mean_N_nm_day": 0.98,
+      "se_N": 0.47,
+      "med_N": 1.0,
+      "mean_spd_knots": 0.897,
+      "bearing_deg": 272.6,
+      "z_E": -8.31,
+      "z_N": 2.08,
+      "expected_sign_match": true
+    },
+    "Gulf Stream / N Atl Drift": {
+      "n": 406,
+      "mean_E_nm_day": -18.99,
+      "se_E": 3.22,
+      "med_E": -11.93,
+      "mean_N_nm_day": 8.28,
+      "se_N": 0.83,
+      "med_N": 7.65,
+      "mean_spd_knots": 0.863,
+      "bearing_deg": 293.6,
+      "z_E": -5.91,
+      "z_N": 10.02,
+      "expected_sign_match": false
+    },
+    "Roaring Forties / S Indian": {
+      "n": 522,
+      "mean_E_nm_day": 17.23,
+      "se_E": 3.05,
+      "med_E": 13.79,
+      "mean_N_nm_day": -3.3,
+      "se_N": 0.77,
+      "med_N": -2.91,
+      "mean_spd_knots": 0.731,
+      "bearing_deg": 100.8,
+      "z_E": 5.64,
+      "z_N": -4.29,
+      "expected_sign_match": true
+    },
+    "Canary Current (E N-Atl)": {
+      "n": 730,
+      "mean_E_nm_day": -3.32,
+      "se_E": 1.55,
+      "med_E": -2.67,
+      "mean_N_nm_day": -4.11,
+      "se_N": 0.44,
+      "med_N": -4.0,
+      "mean_spd_knots": 0.22,
+      "bearing_deg": 218.9,
+      "z_E": -2.14,
+      "z_N": -9.36,
+      "expected_sign_match": true
+    },
+    "Benguela Current (E S-Atl)": {
+      "n": 361,
+      "mean_E_nm_day": -35.72,
+      "se_E": 2.36,
+      "med_E": -27.46,
+      "mean_N_nm_day": 2.52,
+      "se_N": 0.66,
+      "med_N": 2.0,
+      "mean_spd_knots": 1.492,
+      "bearing_deg": 274.0,
+      "z_E": -15.12,
+      "z_N": 3.78,
+      "expected_sign_match": true
+    }
+  },
+  "regions_raw_es": {
+    "Agulhas Current": {
+      "n": 0,
+      "insufficient": true
+    },
+    "North Equatorial (Atl)": {
+      "n": 5,
+      "insufficient": true
+    },
+    "South Equatorial (Atl)": {
+      "n": 20,
+      "mean_E_nm_day": -79.26,
+      "se_E": 12.54,
+      "med_E": -84.97,
+      "mean_N_nm_day": 0.15,
+      "se_N": 1.55,
+      "med_N": 1.0,
+      "mean_spd_knots": 3.302,
+      "bearing_deg": 270.1,
+      "z_E": -6.32,
+      "z_N": 0.1,
+      "expected_sign_match": true
+    },
+    "South Equatorial (Ind)": {
+      "n": 0,
+      "insufficient": true
+    },
+    "Gulf Stream / N Atl Drift": {
+      "n": 0,
+      "insufficient": true
+    },
+    "Roaring Forties / S Indian": {
+      "n": 0,
+      "insufficient": true
+    },
+    "Canary Current (E N-Atl)": {
+      "n": 8,
+      "insufficient": true
+    },
+    "Benguela Current (E S-Atl)": {
+      "n": 0,
+      "insufficient": true
+    }
+  },
+  "regions_delta_all": {
+    "Agulhas Current": {
+      "n": 878,
+      "mean_E_nm_day": -4.36,
+      "se_E": 1.03,
+      "med_E": -1.15,
+      "mean_N_nm_day": -0.07,
+      "se_N": 0.83,
+      "med_N": 0.0,
+      "mean_spd_knots": 0.182,
+      "bearing_deg": 269.0,
+      "z_E": -4.24,
+      "z_N": -0.09,
+      "expected_sign_match": true
+    },
+    "North Equatorial (Atl)": {
+      "n": 2054,
+      "mean_E_nm_day": -5.02,
+      "se_E": 0.53,
+      "med_E": -4.91,
+      "mean_N_nm_day": -0.22,
+      "se_N": 0.37,
+      "med_N": 0.0,
+      "mean_spd_knots": 0.209,
+      "bearing_deg": 267.4,
+      "z_E": -9.47,
+      "z_N": -0.61,
+      "expected_sign_match": true
+    },
+    "South Equatorial (Atl)": {
+      "n": 1025,
+      "mean_E_nm_day": -7.37,
+      "se_E": 0.85,
+      "med_E": -7.57,
+      "mean_N_nm_day": -0.28,
+      "se_N": 0.39,
+      "med_N": 0.0,
+      "mean_spd_knots": 0.307,
+      "bearing_deg": 267.8,
+      "z_E": -8.65,
+      "z_N": -0.72,
+      "expected_sign_match": true
+    },
+    "South Equatorial (Ind)": {
+      "n": 694,
+      "mean_E_nm_day": -7.79,
+      "se_E": 0.81,
+      "med_E": -5.27,
+      "mean_N_nm_day": 0.24,
+      "se_N": 0.6,
+      "med_N": 0.0,
+      "mean_spd_knots": 0.325,
+      "bearing_deg": 271.8,
+      "z_E": -9.57,
+      "z_N": 0.41,
+      "expected_sign_match": true
+    },
+    "Gulf Stream / N Atl Drift": {
+      "n": 473,
+      "mean_E_nm_day": 0.69,
+      "se_E": 1.01,
+      "med_E": 0.12,
+      "mean_N_nm_day": 0.49,
+      "se_N": 0.79,
+      "med_N": 0.53,
+      "mean_spd_knots": 0.035,
+      "bearing_deg": 54.7,
+      "z_E": 0.68,
+      "z_N": 0.62,
+      "expected_sign_match": true
+    },
+    "Roaring Forties / S Indian": {
+      "n": 574,
+      "mean_E_nm_day": 4.59,
+      "se_E": 1.11,
+      "med_E": 0.95,
+      "mean_N_nm_day": -2.08,
+      "se_N": 0.98,
+      "med_N": -0.93,
+      "mean_spd_knots": 0.21,
+      "bearing_deg": 114.4,
+      "z_E": 4.12,
+      "z_N": -2.12,
+      "expected_sign_match": true
+    },
+    "Canary Current (E N-Atl)": {
+      "n": 655,
+      "mean_E_nm_day": -1.6,
+      "se_E": 0.97,
+      "med_E": -0.44,
+      "mean_N_nm_day": -0.02,
+      "se_N": 0.55,
+      "med_N": 0.0,
+      "mean_spd_knots": 0.067,
+      "bearing_deg": 269.1,
+      "z_E": -1.64,
+      "z_N": -0.04,
+      "expected_sign_match": true
+    },
+    "Benguela Current (E S-Atl)": {
+      "n": 312,
+      "mean_E_nm_day": -5.19,
+      "se_E": 1.33,
+      "med_E": -3.76,
+      "mean_N_nm_day": -0.73,
+      "se_N": 0.85,
+      "med_N": -1.0,
+      "mean_spd_knots": 0.218,
+      "bearing_deg": 262.0,
+      "z_E": -3.9,
+      "z_N": -0.86,
+      "expected_sign_match": false
+    }
+  }
+}
